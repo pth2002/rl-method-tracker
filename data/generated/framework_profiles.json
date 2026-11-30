@@ -3,7 +3,7 @@
  "core_sizes": {
   "verl": {
    "core_authors": 41,
-   "all_authors": 773
+   "all_authors": 781
   },
   "trl": {
    "core_authors": 2,
@@ -11,11 +11,11 @@
   },
   "openrlhf": {
    "core_authors": 2,
-   "all_authors": 95
+   "all_authors": 104
   },
   "nemo-rl": {
-   "core_authors": 11,
-   "all_authors": 192
+   "core_authors": 12,
+   "all_authors": 197
   },
   "roll": {
    "core_authors": 5,
@@ -23,15 +23,15 @@
   },
   "slime": {
    "core_authors": 2,
-   "all_authors": 181
+   "all_authors": 182
   },
   "areal": {
    "core_authors": 4,
-   "all_authors": 136
+   "all_authors": 140
   },
   "verl_recipe": {
    "core_authors": 13,
-   "all_authors": 51
+   "all_authors": 52
   }
  },
  "frameworks": {
