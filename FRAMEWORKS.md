@@ -9,18 +9,18 @@ for maintainers and misses reviewers without merge rights.
 
 ## verl
 
-Repository: https://github.com/volcengine/verl (snapshot `7b6c9cc0e1`, 2026-11-23)
+Repository: https://github.com/volcengine/verl (snapshot `d831e7e4ea`, 2026-11-30)
 
-Contribution rules: [CONTRIBUTING.md](https://github.com/volcengine/verl/blob/7b6c9cc0e19de780ca52c0c35d5157348955a3dc/CONTRIBUTING.md), [.github/PULL_REQUEST_TEMPLATE.md](https://github.com/volcengine/verl/blob/7b6c9cc0e19de780ca52c0c35d5157348955a3dc/.github/PULL_REQUEST_TEMPLATE.md), [AGENTS.md](https://github.com/volcengine/verl/blob/7b6c9cc0e19de780ca52c0c35d5157348955a3dc/AGENTS.md)
+Contribution rules: [CONTRIBUTING.md](https://github.com/volcengine/verl/blob/d831e7e4ea88360649aee4d8aa29da8ec5b5cfa8/CONTRIBUTING.md), [.github/PULL_REQUEST_TEMPLATE.md](https://github.com/volcengine/verl/blob/d831e7e4ea88360649aee4d8aa29da8ec5b5cfa8/.github/PULL_REQUEST_TEMPLATE.md), [AGENTS.md](https://github.com/volcengine/verl/blob/d831e7e4ea88360649aee4d8aa29da8ec5b5cfa8/AGENTS.md)
 
 Where RL algorithms live:
 
-- advantage estimators (core): [`verl/trainer/ppo/core_algos.py`](https://github.com/volcengine/verl/blob/7b6c9cc0e19de780ca52c0c35d5157348955a3dc/verl/trainer/ppo/core_algos.py)
-- policy losses (core): [`verl/trainer/ppo/core_algos.py`](https://github.com/volcengine/verl/blob/7b6c9cc0e19de780ca52c0c35d5157348955a3dc/verl/trainer/ppo/core_algos.py)
-- loss aggregation (option): [`verl/trainer/ppo/core_algos.py`](https://github.com/volcengine/verl/blob/7b6c9cc0e19de780ca52c0c35d5157348955a3dc/verl/trainer/ppo/core_algos.py)
-- configuration switches (option): [`verl`](https://github.com/volcengine/verl/tree/7b6c9cc0e19de780ca52c0c35d5157348955a3dc/verl), [`recipe`](https://github.com/verl-project/verl-recipe/tree/e7f889574b8301cc0f0fc1d57c6d67f31ffeb689) (submodule)
+- advantage estimators (core): [`verl/trainer/ppo/core_algos.py`](https://github.com/volcengine/verl/blob/d831e7e4ea88360649aee4d8aa29da8ec5b5cfa8/verl/trainer/ppo/core_algos.py)
+- policy losses (core): [`verl/trainer/ppo/core_algos.py`](https://github.com/volcengine/verl/blob/d831e7e4ea88360649aee4d8aa29da8ec5b5cfa8/verl/trainer/ppo/core_algos.py)
+- loss aggregation (option): [`verl/trainer/ppo/core_algos.py`](https://github.com/volcengine/verl/blob/d831e7e4ea88360649aee4d8aa29da8ec5b5cfa8/verl/trainer/ppo/core_algos.py)
+- configuration switches (option): [`verl`](https://github.com/volcengine/verl/tree/d831e7e4ea88360649aee4d8aa29da8ec5b5cfa8/verl), [`recipe`](https://github.com/verl-project/verl-recipe/tree/e7f889574b8301cc0f0fc1d57c6d67f31ffeb689) (submodule)
 - recipes (recipe): [`recipe`](https://github.com/verl-project/verl-recipe/tree/e7f889574b8301cc0f0fc1d57c6d67f31ffeb689) (submodule)
-- verl-recipe recipes (recipe): [repository root](https://github.com/verl-project/verl-recipe/tree/654568c9497d28c9b712fa9477f2791cb885c9ea)
+- verl-recipe recipes (recipe): [repository root](https://github.com/verl-project/verl-recipe/tree/385df518835f5f68d33964cf06cba86646d18f74)
 
 How recent methods came in: 27 pull requests brought methods with a source from 2025 or later into verl. Prior mergers opened 1 of them, and the median time from opening to merge was 10 days.
 
@@ -63,16 +63,16 @@ Public proposals for methods that no framework included:
 
 ## TRL
 
-Repository: https://github.com/huggingface/trl (snapshot `56e48a8933`, 2026-11-23)
+Repository: https://github.com/huggingface/trl (snapshot `a66875527e`, 2026-11-30)
 
-Contribution rules: [CONTRIBUTING.md](https://github.com/huggingface/trl/blob/56e48a8933f0ecb56a50947f41b94455154bfa75/CONTRIBUTING.md), [.github/PULL_REQUEST_TEMPLATE.md](https://github.com/huggingface/trl/blob/56e48a8933f0ecb56a50947f41b94455154bfa75/.github/PULL_REQUEST_TEMPLATE.md), [AGENTS.md](https://github.com/huggingface/trl/blob/56e48a8933f0ecb56a50947f41b94455154bfa75/AGENTS.md)
+Contribution rules: [CONTRIBUTING.md](https://github.com/huggingface/trl/blob/a66875527e6082e1cfc3701279484eed19c56177/CONTRIBUTING.md), [.github/PULL_REQUEST_TEMPLATE.md](https://github.com/huggingface/trl/blob/a66875527e6082e1cfc3701279484eed19c56177/.github/PULL_REQUEST_TEMPLATE.md), [AGENTS.md](https://github.com/huggingface/trl/blob/a66875527e6082e1cfc3701279484eed19c56177/AGENTS.md)
 
 Where RL algorithms live:
 
-- trainers (core): [`trl/trainer`](https://github.com/huggingface/trl/tree/56e48a8933f0ecb56a50947f41b94455154bfa75/trl/trainer)
-- GRPO loss types (core): [`trl/trainer/grpo_trainer.py`](https://github.com/huggingface/trl/blob/56e48a8933f0ecb56a50947f41b94455154bfa75/trl/trainer/grpo_trainer.py)
-- GRPO switches (option): [`trl/trainer/grpo_config.py`](https://github.com/huggingface/trl/blob/56e48a8933f0ecb56a50947f41b94455154bfa75/trl/trainer/grpo_config.py)
-- experimental trainers (experimental): [`trl/experimental`](https://github.com/huggingface/trl/tree/56e48a8933f0ecb56a50947f41b94455154bfa75/trl/experimental)
+- trainers (core): [`trl/trainer`](https://github.com/huggingface/trl/tree/a66875527e6082e1cfc3701279484eed19c56177/trl/trainer)
+- GRPO loss types (core): [`trl/trainer/grpo_trainer.py`](https://github.com/huggingface/trl/blob/a66875527e6082e1cfc3701279484eed19c56177/trl/trainer/grpo_trainer.py)
+- GRPO switches (option): [`trl/trainer/grpo_config.py`](https://github.com/huggingface/trl/blob/a66875527e6082e1cfc3701279484eed19c56177/trl/trainer/grpo_config.py)
+- experimental trainers (experimental): [`trl/experimental`](https://github.com/huggingface/trl/tree/a66875527e6082e1cfc3701279484eed19c56177/trl/experimental)
 
 How recent methods came in: 23 pull requests brought methods with a source from 2025 or later into TRL. Prior mergers opened 13 of them, and the median time from opening to merge was 5 days.
 
@@ -111,15 +111,15 @@ Public proposals for methods that no framework included:
 
 ## OpenRLHF
 
-Repository: https://github.com/OpenRLHF/OpenRLHF (snapshot `26494490bc`, 2026-11-03)
+Repository: https://github.com/OpenRLHF/OpenRLHF (snapshot `83b31eca3a`, 2026-11-27)
 
-Contribution rules: [CONTRIBUTING.md](https://github.com/OpenRLHF/OpenRLHF/blob/26494490bc237f6c3af62dab6117e6bbb0a78dba/CONTRIBUTING.md), [AGENTS.md](https://github.com/OpenRLHF/OpenRLHF/blob/26494490bc237f6c3af62dab6117e6bbb0a78dba/AGENTS.md)
+Contribution rules: [CONTRIBUTING.md](https://github.com/OpenRLHF/OpenRLHF/blob/83b31eca3a5cf17afb46263cb33d518f519cffb9/CONTRIBUTING.md), [AGENTS.md](https://github.com/OpenRLHF/OpenRLHF/blob/83b31eca3a5cf17afb46263cb33d518f519cffb9/AGENTS.md)
 
 Where RL algorithms live:
 
-- advantage estimators (core): [`openrlhf/cli/train_ppo_ray.py`](https://github.com/OpenRLHF/OpenRLHF/blob/26494490bc237f6c3af62dab6117e6bbb0a78dba/openrlhf/cli/train_ppo_ray.py)
-- policy loss types (core): [`openrlhf/cli/train_ppo_ray.py`](https://github.com/OpenRLHF/OpenRLHF/blob/26494490bc237f6c3af62dab6117e6bbb0a78dba/openrlhf/cli/train_ppo_ray.py)
-- configuration switches (option): [`openrlhf`](https://github.com/OpenRLHF/OpenRLHF/tree/26494490bc237f6c3af62dab6117e6bbb0a78dba/openrlhf)
+- advantage estimators (core): [`openrlhf/cli/train_ppo_ray.py`](https://github.com/OpenRLHF/OpenRLHF/blob/83b31eca3a5cf17afb46263cb33d518f519cffb9/openrlhf/cli/train_ppo_ray.py)
+- policy loss types (core): [`openrlhf/cli/train_ppo_ray.py`](https://github.com/OpenRLHF/OpenRLHF/blob/83b31eca3a5cf17afb46263cb33d518f519cffb9/openrlhf/cli/train_ppo_ray.py)
+- configuration switches (option): [`openrlhf`](https://github.com/OpenRLHF/OpenRLHF/tree/83b31eca3a5cf17afb46263cb33d518f519cffb9/openrlhf)
 
 How recent methods came in: 5 pull requests brought methods with a source from 2025 or later into OpenRLHF. Prior mergers opened 4 of them, and the median time from opening to merge was 0 days.
 
@@ -143,15 +143,15 @@ Public proposals for methods that no framework included:
 
 ## NeMo-RL
 
-Repository: https://github.com/NVIDIA-NeMo/RL (snapshot `da067f1331`, 2026-11-22)
+Repository: https://github.com/NVIDIA-NeMo/RL (snapshot `02eb4d9335`, 2026-11-30)
 
-Contribution rules: [CONTRIBUTING.md](https://github.com/NVIDIA-NeMo/RL/blob/da067f1331683b136022ab39172673fc05702dfe/CONTRIBUTING.md), [.github/PULL_REQUEST_TEMPLATE.md](https://github.com/NVIDIA-NeMo/RL/blob/da067f1331683b136022ab39172673fc05702dfe/.github/PULL_REQUEST_TEMPLATE.md), [AGENTS.md](https://github.com/NVIDIA-NeMo/RL/blob/da067f1331683b136022ab39172673fc05702dfe/AGENTS.md)
+Contribution rules: [CONTRIBUTING.md](https://github.com/NVIDIA-NeMo/RL/blob/02eb4d9335f596a105557e9b7547965ada6f8213/CONTRIBUTING.md), [.github/PULL_REQUEST_TEMPLATE.md](https://github.com/NVIDIA-NeMo/RL/blob/02eb4d9335f596a105557e9b7547965ada6f8213/.github/PULL_REQUEST_TEMPLATE.md), [AGENTS.md](https://github.com/NVIDIA-NeMo/RL/blob/02eb4d9335f596a105557e9b7547965ada6f8213/AGENTS.md)
 
 Where RL algorithms live:
 
-- advantage estimators (core): [`nemo_rl/algorithms/advantage_estimator.py`](https://github.com/NVIDIA-NeMo/RL/blob/da067f1331683b136022ab39172673fc05702dfe/nemo_rl/algorithms/advantage_estimator.py)
-- configuration switches (option): [`nemo_rl`](https://github.com/NVIDIA-NeMo/RL/tree/da067f1331683b136022ab39172673fc05702dfe/nemo_rl)
-- listed code changes (conditional default): [`nemo_rl/algorithms/loss/loss_functions.py`](https://github.com/NVIDIA-NeMo/RL/blob/da067f1331683b136022ab39172673fc05702dfe/nemo_rl/algorithms/loss/loss_functions.py)
+- advantage estimators (core): [`nemo_rl/algorithms/advantage_estimator.py`](https://github.com/NVIDIA-NeMo/RL/blob/02eb4d9335f596a105557e9b7547965ada6f8213/nemo_rl/algorithms/advantage_estimator.py)
+- configuration switches (option): [`nemo_rl`](https://github.com/NVIDIA-NeMo/RL/tree/02eb4d9335f596a105557e9b7547965ada6f8213/nemo_rl)
+- listed code changes (conditional default): [`nemo_rl/algorithms/loss/loss_functions.py`](https://github.com/NVIDIA-NeMo/RL/blob/02eb4d9335f596a105557e9b7547965ada6f8213/nemo_rl/algorithms/loss/loss_functions.py)
 
 How recent methods came in: 13 pull requests brought methods with a source from 2025 or later into NeMo-RL. Prior mergers opened 2 of them, and the median time from opening to merge was 17 days.
 
@@ -174,30 +174,30 @@ Public proposals for methods that no framework included:
 
 ## ROLL
 
-Repository: https://github.com/alibaba/ROLL (snapshot `7c0ded3d62`, 2026-11-03)
+Repository: https://github.com/alibaba/ROLL (snapshot `601c244226`, 2026-11-25)
 
 Contribution rules: no contribution guide at the snapshot.
 
 Where RL algorithms live:
 
-- advantage estimators (core): [`roll/configs/base_config.py`](https://github.com/alibaba/ROLL/blob/7c0ded3d621ad4f45fb4d6675914de5eae8918eb/roll/configs/base_config.py)
-- policy-gradient variants (core): [`roll/pipeline/agentic/agentic_actor_pg_worker.py`](https://github.com/alibaba/ROLL/blob/7c0ded3d621ad4f45fb4d6675914de5eae8918eb/roll/pipeline/agentic/agentic_actor_pg_worker.py), [`roll/pipeline/rlvr/actor_pg_worker.py`](https://github.com/alibaba/ROLL/blob/7c0ded3d621ad4f45fb4d6675914de5eae8918eb/roll/pipeline/rlvr/actor_pg_worker.py), [`roll/pipeline/rlvr/actor_worker.py`](https://github.com/alibaba/ROLL/blob/7c0ded3d621ad4f45fb4d6675914de5eae8918eb/roll/pipeline/rlvr/actor_worker.py)
-- loss aggregation (option): [`roll/configs/base_config.py`](https://github.com/alibaba/ROLL/blob/7c0ded3d621ad4f45fb4d6675914de5eae8918eb/roll/configs/base_config.py)
-- configuration switches (option): [`roll`](https://github.com/alibaba/ROLL/tree/7c0ded3d621ad4f45fb4d6675914de5eae8918eb/roll)
-- listed pipelines (core): [`roll/pipeline/agentic/env_manager/traj_env_manager.py`](https://github.com/alibaba/ROLL/blob/7c0ded3d621ad4f45fb4d6675914de5eae8918eb/roll/pipeline/agentic/env_manager/traj_env_manager.py)
+- advantage estimators (core): [`roll/configs/base_config.py`](https://github.com/alibaba/ROLL/blob/601c24422668167398de317ab48019e50faaf6ec/roll/configs/base_config.py)
+- policy-gradient variants (core): [`roll/pipeline/agentic/agentic_actor_pg_worker.py`](https://github.com/alibaba/ROLL/blob/601c24422668167398de317ab48019e50faaf6ec/roll/pipeline/agentic/agentic_actor_pg_worker.py), [`roll/pipeline/rlvr/actor_pg_worker.py`](https://github.com/alibaba/ROLL/blob/601c24422668167398de317ab48019e50faaf6ec/roll/pipeline/rlvr/actor_pg_worker.py), [`roll/pipeline/rlvr/actor_worker.py`](https://github.com/alibaba/ROLL/blob/601c24422668167398de317ab48019e50faaf6ec/roll/pipeline/rlvr/actor_worker.py)
+- loss aggregation (option): [`roll/configs/base_config.py`](https://github.com/alibaba/ROLL/blob/601c24422668167398de317ab48019e50faaf6ec/roll/configs/base_config.py)
+- configuration switches (option): [`roll`](https://github.com/alibaba/ROLL/tree/601c24422668167398de317ab48019e50faaf6ec/roll)
+- listed pipelines (core): [`roll/pipeline/agentic/env_manager/traj_env_manager.py`](https://github.com/alibaba/ROLL/blob/601c24422668167398de317ab48019e50faaf6ec/roll/pipeline/agentic/env_manager/traj_env_manager.py)
 
 How recent methods came in: 0 pull requests brought methods with a source from 2025 or later into ROLL. Prior mergers opened 0 of them, and the median time from opening to merge was None days.
 
 ## slime
 
-Repository: https://github.com/THUDM/slime (snapshot `79aa41a884`, 2026-11-06)
+Repository: https://github.com/THUDM/slime (snapshot `e3b669fd19`, 2026-11-27)
 
-Contribution rules: [CONTRIBUTING.md](https://github.com/THUDM/slime/blob/79aa41a884ab0bf65222c94418f6357d3c31192b/CONTRIBUTING.md)
+Contribution rules: [CONTRIBUTING.md](https://github.com/THUDM/slime/blob/e3b669fd1919b12e9c30749cbb11becfd6a271ce/CONTRIBUTING.md)
 
 Where RL algorithms live:
 
-- advantage estimators (core): [`slime/utils/arguments.py`](https://github.com/THUDM/slime/blob/79aa41a884ab0bf65222c94418f6357d3c31192b/slime/utils/arguments.py)
-- configuration switches (option): [`slime`](https://github.com/THUDM/slime/tree/79aa41a884ab0bf65222c94418f6357d3c31192b/slime)
+- advantage estimators (core): [`slime/utils/arguments.py`](https://github.com/THUDM/slime/blob/e3b669fd1919b12e9c30749cbb11becfd6a271ce/slime/utils/arguments.py)
+- configuration switches (option): [`slime`](https://github.com/THUDM/slime/tree/e3b669fd1919b12e9c30749cbb11becfd6a271ce/slime)
 
 How recent methods came in: 7 pull requests brought methods with a source from 2025 or later into slime. Prior mergers opened 6 of them, and the median time from opening to merge was 0 days.
 
@@ -222,14 +222,14 @@ Public proposals for methods that no framework included:
 
 ## AReaL
 
-Repository: https://github.com/inclusionAI/AReaL (snapshot `f8c706b0be`, 2026-11-23)
+Repository: https://github.com/inclusionAI/AReaL (snapshot `7d685f5c87`, 2026-11-30)
 
-Contribution rules: [CONTRIBUTING.md](https://github.com/inclusionAI/AReaL/blob/f8c706b0bec865aafbbee67f59af507316f29965/CONTRIBUTING.md), [.github/PULL_REQUEST_TEMPLATE.md](https://github.com/inclusionAI/AReaL/blob/f8c706b0bec865aafbbee67f59af507316f29965/.github/PULL_REQUEST_TEMPLATE.md), [AGENTS.md](https://github.com/inclusionAI/AReaL/blob/f8c706b0bec865aafbbee67f59af507316f29965/AGENTS.md)
+Contribution rules: [CONTRIBUTING.md](https://github.com/inclusionAI/AReaL/blob/7d685f5c87abbadf5ade6df44ad2a2cb316f283c/CONTRIBUTING.md), [.github/PULL_REQUEST_TEMPLATE.md](https://github.com/inclusionAI/AReaL/blob/7d685f5c87abbadf5ade6df44ad2a2cb316f283c/.github/PULL_REQUEST_TEMPLATE.md), [AGENTS.md](https://github.com/inclusionAI/AReaL/blob/7d685f5c87abbadf5ade6df44ad2a2cb316f283c/AGENTS.md)
 
 Where RL algorithms live:
 
-- configuration switches (option): [`areal`](https://github.com/inclusionAI/AReaL/tree/f8c706b0bec865aafbbee67f59af507316f29965/areal)
-- algorithm configurations (option): [`examples/math`](https://github.com/inclusionAI/AReaL/tree/f8c706b0bec865aafbbee67f59af507316f29965/examples/math)
+- configuration switches (option): [`areal`](https://github.com/inclusionAI/AReaL/tree/7d685f5c87abbadf5ade6df44ad2a2cb316f283c/areal)
+- algorithm configurations (option): [`examples/math`](https://github.com/inclusionAI/AReaL/tree/7d685f5c87abbadf5ade6df44ad2a2cb316f283c/examples/math)
 
 How recent methods came in: 13 pull requests brought methods with a source from 2025 or later into AReaL. Prior mergers opened 3 of them, and the median time from opening to merge was 6 days.
 
