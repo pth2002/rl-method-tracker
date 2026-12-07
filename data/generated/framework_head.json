@@ -1,8 +1,8 @@
 {
   "verl": {
     "url": "https://github.com/volcengine/verl",
-    "head_sha": "d831e7e4ea88360649aee4d8aa29da8ec5b5cfa8",
-    "head_date": "2026-11-30",
+    "head_sha": "b75dd5f03e3292ea4c719f63aa7dc0146ab34a37",
+    "head_date": "2026-12-07",
     "surfaces": {
       "adv_estimator": [
         "gae",
@@ -68,8 +68,8 @@
   },
   "verl_recipe": {
     "url": "https://github.com/verl-project/verl-recipe",
-    "head_sha": "385df518835f5f68d33964cf06cba86646d18f74",
-    "head_date": "2026-11-26",
+    "head_sha": "d0c3723980b98543b00d0e9feb4c0379dbcf808e",
+    "head_date": "2026-12-07",
     "surfaces": {
       "recipe": [
         "async_flow",
@@ -116,8 +116,8 @@
   },
   "trl": {
     "url": "https://github.com/huggingface/trl",
-    "head_sha": "a66875527e6082e1cfc3701279484eed19c56177",
-    "head_date": "2026-11-30",
+    "head_sha": "ddadb307b55c8b358d12a8c9d6034bb278f4f705",
+    "head_date": "2026-12-07",
     "surfaces": {
       "trainer": [
         "async_grpo",
@@ -165,7 +165,6 @@
         "gkd",
         "gmpo",
         "gold",
-        "harbor",
         "iw_opd",
         "kto",
         "online_dpo",
@@ -222,8 +221,8 @@
   },
   "nemo-rl": {
     "url": "https://github.com/NVIDIA-NeMo/RL",
-    "head_sha": "02eb4d9335f596a105557e9b7547965ada6f8213",
-    "head_date": "2026-11-30",
+    "head_sha": "524507edffbdb063e45a21059a2586a273c88095",
+    "head_date": "2026-12-07",
     "surfaces": {
       "adv_estimator": [
         "gdpo",
@@ -263,8 +262,8 @@
   },
   "roll": {
     "url": "https://github.com/alibaba/ROLL",
-    "head_sha": "601c24422668167398de317ab48019e50faaf6ec",
-    "head_date": "2026-11-25",
+    "head_sha": "cbc9af8463e99c2f0df5171229b8c465efcdb5d5",
+    "head_date": "2026-12-03",
     "surfaces": {
       "adv_estimator": [
         "agentic_reinforce",
@@ -313,8 +312,8 @@
   },
   "slime": {
     "url": "https://github.com/THUDM/slime",
-    "head_sha": "e3b669fd1919b12e9c30749cbb11becfd6a271ce",
-    "head_date": "2026-11-27",
+    "head_sha": "8ec3d9edd9d19ac08e989770dad502f9e3d4db89",
+    "head_date": "2026-12-04",
     "surfaces": {
       "adv_estimator": [
         "cispo",
@@ -343,8 +342,8 @@
   },
   "areal": {
     "url": "https://github.com/inclusionAI/AReaL",
-    "head_sha": "7d685f5c87abbadf5ade6df44ad2a2cb316f283c",
-    "head_date": "2026-11-30",
+    "head_sha": "703b8ceb2def44e1b35b8f4fd6e55c27c0aa12fc",
+    "head_date": "2026-12-07",
     "surfaces": {
       "options": [
         "binary_kl",

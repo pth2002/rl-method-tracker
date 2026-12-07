@@ -7,7 +7,7 @@
     "setting": null,
     "path": "trl/experimental/a2po",
     "line": null,
-    "url": "https://github.com/huggingface/trl/tree/a66875527e6082e1cfc3701279484eed19c56177/trl/experimental/a2po"
+    "url": "https://github.com/huggingface/trl/tree/ddadb307b55c8b358d12a8c9d6034bb278f4f705/trl/experimental/a2po"
    }
   ]
  },
@@ -19,7 +19,7 @@
     "setting": null,
     "path": "infigui-g1",
     "line": null,
-    "url": "https://github.com/verl-project/verl-recipe/tree/385df518835f5f68d33964cf06cba86646d18f74/infigui-g1"
+    "url": "https://github.com/verl-project/verl-recipe/tree/d0c3723980b98543b00d0e9feb4c0379dbcf808e/infigui-g1"
    }
   ]
  },
@@ -30,8 +30,8 @@
     "tier": "option",
     "setting": "use_decoupled_loss",
     "path": "areal/api/cli_args.py",
-    "line": 2202,
-    "url": "https://github.com/inclusionAI/AReaL/blob/7d685f5c87abbadf5ade6df44ad2a2cb316f283c/areal/api/cli_args.py#L2202"
+    "line": 2311,
+    "url": "https://github.com/inclusionAI/AReaL/blob/703b8ceb2def44e1b35b8f4fd6e55c27c0aa12fc/areal/api/cli_args.py#L2311"
    }
   ]
  },
@@ -43,7 +43,7 @@
     "setting": null,
     "path": "trl/experimental/bema_for_ref_model",
     "line": null,
-    "url": "https://github.com/huggingface/trl/tree/a66875527e6082e1cfc3701279484eed19c56177/trl/experimental/bema_for_ref_model"
+    "url": "https://github.com/huggingface/trl/tree/ddadb307b55c8b358d12a8c9d6034bb278f4f705/trl/experimental/bema_for_ref_model"
    }
   ]
  },
@@ -54,8 +54,8 @@
     "tier": "core",
     "setting": "cispo",
     "path": "verl/trainer/ppo/core_algos.py",
-    "line": 2047,
-    "url": "https://github.com/volcengine/verl/blob/d831e7e4ea88360649aee4d8aa29da8ec5b5cfa8/verl/trainer/ppo/core_algos.py#L2047"
+    "line": 2053,
+    "url": "https://github.com/volcengine/verl/blob/b75dd5f03e3292ea4c719f63aa7dc0146ab34a37/verl/trainer/ppo/core_algos.py#L2053"
    }
   ],
   "trl": [
@@ -64,8 +64,8 @@
     "tier": "core",
     "setting": "cispo",
     "path": "trl/trainer/grpo_trainer.py",
-    "line": 998,
-    "url": "https://github.com/huggingface/trl/blob/a66875527e6082e1cfc3701279484eed19c56177/trl/trainer/grpo_trainer.py#L998"
+    "line": 1017,
+    "url": "https://github.com/huggingface/trl/blob/ddadb307b55c8b358d12a8c9d6034bb278f4f705/trl/trainer/grpo_trainer.py#L1017"
    }
   ],
   "nemo-rl": [
@@ -75,7 +75,7 @@
     "setting": "use_cispo",
     "path": "nemo_rl/algorithms/loss/clipped_pg.py",
     "line": 144,
-    "url": "https://github.com/NVIDIA-NeMo/RL/blob/02eb4d9335f596a105557e9b7547965ada6f8213/nemo_rl/algorithms/loss/clipped_pg.py#L144"
+    "url": "https://github.com/NVIDIA-NeMo/RL/blob/524507edffbdb063e45a21059a2586a273c88095/nemo_rl/algorithms/loss/clipped_pg.py#L144"
    }
   ],
   "roll": [
@@ -85,7 +85,7 @@
     "setting": "cispo",
     "path": "roll/pipeline/agentic/agentic_actor_pg_worker.py",
     "line": 95,
-    "url": "https://github.com/alibaba/ROLL/blob/601c24422668167398de317ab48019e50faaf6ec/roll/pipeline/agentic/agentic_actor_pg_worker.py#L95"
+    "url": "https://github.com/alibaba/ROLL/blob/cbc9af8463e99c2f0df5171229b8c465efcdb5d5/roll/pipeline/agentic/agentic_actor_pg_worker.py#L95"
    }
   ],
   "slime": [
@@ -95,7 +95,7 @@
     "setting": "cispo",
     "path": "slime/utils/arguments.py",
     "line": 1069,
-    "url": "https://github.com/THUDM/slime/blob/e3b669fd1919b12e9c30749cbb11becfd6a271ce/slime/utils/arguments.py#L1069"
+    "url": "https://github.com/THUDM/slime/blob/8ec3d9edd9d19ac08e989770dad502f9e3d4db89/slime/utils/arguments.py#L1069"
    }
   ],
   "areal": [
@@ -104,8 +104,8 @@
     "tier": "option",
     "setting": "use_cispo_loss",
     "path": "areal/api/cli_args.py",
-    "line": 2163,
-    "url": "https://github.com/inclusionAI/AReaL/blob/7d685f5c87abbadf5ade6df44ad2a2cb316f283c/areal/api/cli_args.py#L2163"
+    "line": 2265,
+    "url": "https://github.com/inclusionAI/AReaL/blob/703b8ceb2def44e1b35b8f4fd6e55c27c0aa12fc/areal/api/cli_args.py#L2265"
    }
   ]
  },
@@ -117,7 +117,7 @@
     "setting": null,
     "path": "collabllm",
     "line": null,
-    "url": "https://github.com/verl-project/verl-recipe/tree/385df518835f5f68d33964cf06cba86646d18f74/collabllm"
+    "url": "https://github.com/verl-project/verl-recipe/tree/d0c3723980b98543b00d0e9feb4c0379dbcf808e/collabllm"
    }
   ]
  },
@@ -128,8 +128,8 @@
     "tier": "option",
     "setting": "clip_ratio_high",
     "path": "verl/workers/config/actor.py",
-    "line": 157,
-    "url": "https://github.com/volcengine/verl/blob/d831e7e4ea88360649aee4d8aa29da8ec5b5cfa8/verl/workers/config/actor.py#L157"
+    "line": 158,
+    "url": "https://github.com/volcengine/verl/blob/b75dd5f03e3292ea4c719f63aa7dc0146ab34a37/verl/workers/config/actor.py#L158"
    },
    {
     "token": "dapo",
@@ -137,7 +137,7 @@
     "setting": null,
     "path": "dapo",
     "line": null,
-    "url": "https://github.com/verl-project/verl-recipe/tree/385df518835f5f68d33964cf06cba86646d18f74/dapo"
+    "url": "https://github.com/verl-project/verl-recipe/tree/d0c3723980b98543b00d0e9feb4c0379dbcf808e/dapo"
    }
   ],
   "trl": [
@@ -146,8 +146,8 @@
     "tier": "option",
     "setting": "epsilon_high",
     "path": "trl/trainer/grpo_config.py",
-    "line": 728,
-    "url": "https://github.com/huggingface/trl/blob/a66875527e6082e1cfc3701279484eed19c56177/trl/trainer/grpo_config.py#L728"
+    "line": 731,
+    "url": "https://github.com/huggingface/trl/blob/ddadb307b55c8b358d12a8c9d6034bb278f4f705/trl/trainer/grpo_config.py#L731"
    }
   ],
   "openrlhf": [
@@ -167,7 +167,7 @@
     "setting": "ratio_clip_max",
     "path": "nemo_rl/algorithms/loss/clipped_pg.py",
     "line": 139,
-    "url": "https://github.com/NVIDIA-NeMo/RL/blob/02eb4d9335f596a105557e9b7547965ada6f8213/nemo_rl/algorithms/loss/clipped_pg.py#L139"
+    "url": "https://github.com/NVIDIA-NeMo/RL/blob/524507edffbdb063e45a21059a2586a273c88095/nemo_rl/algorithms/loss/clipped_pg.py#L139"
    }
   ],
   "roll": [
@@ -177,7 +177,7 @@
     "setting": "pg_clip_high",
     "path": "roll/configs/base_config.py",
     "line": 570,
-    "url": "https://github.com/alibaba/ROLL/blob/601c24422668167398de317ab48019e50faaf6ec/roll/configs/base_config.py#L570"
+    "url": "https://github.com/alibaba/ROLL/blob/cbc9af8463e99c2f0df5171229b8c465efcdb5d5/roll/configs/base_config.py#L570"
    }
   ],
   "slime": [
@@ -187,7 +187,7 @@
     "setting": "--eps-clip-high",
     "path": "slime/utils/arguments.py",
     "line": 1023,
-    "url": "https://github.com/THUDM/slime/blob/e3b669fd1919b12e9c30749cbb11becfd6a271ce/slime/utils/arguments.py#L1023"
+    "url": "https://github.com/THUDM/slime/blob/8ec3d9edd9d19ac08e989770dad502f9e3d4db89/slime/utils/arguments.py#L1023"
    }
   ],
   "areal": [
@@ -196,8 +196,8 @@
     "tier": "option",
     "setting": "eps_clip_higher",
     "path": "areal/api/cli_args.py",
-    "line": 2033,
-    "url": "https://github.com/inclusionAI/AReaL/blob/7d685f5c87abbadf5ade6df44ad2a2cb316f283c/areal/api/cli_args.py#L2033"
+    "line": 2135,
+    "url": "https://github.com/inclusionAI/AReaL/blob/703b8ceb2def44e1b35b8f4fd6e55c27c0aa12fc/areal/api/cli_args.py#L2135"
    },
    {
     "token": "dapo_dynamic_bs",
@@ -205,7 +205,7 @@
     "setting": null,
     "path": "examples/math/gsm8k_dapo_dynamic_bs.yaml",
     "line": null,
-    "url": "https://github.com/inclusionAI/AReaL/blob/7d685f5c87abbadf5ade6df44ad2a2cb316f283c/examples/math/gsm8k_dapo_dynamic_bs.yaml"
+    "url": "https://github.com/inclusionAI/AReaL/blob/703b8ceb2def44e1b35b8f4fd6e55c27c0aa12fc/examples/math/gsm8k_dapo_dynamic_bs.yaml"
    }
   ]
  },
@@ -216,8 +216,8 @@
     "tier": "option",
     "setting": "filter_groups",
     "path": "verl/trainer/config/algorithm.py",
-    "line": 743,
-    "url": "https://github.com/volcengine/verl/blob/d831e7e4ea88360649aee4d8aa29da8ec5b5cfa8/verl/trainer/config/algorithm.py#L743"
+    "line": 108,
+    "url": "https://github.com/volcengine/verl/blob/b75dd5f03e3292ea4c719f63aa7dc0146ab34a37/verl/trainer/config/algorithm.py#L108"
    },
    {
     "token": "dapo",
@@ -225,7 +225,7 @@
     "setting": null,
     "path": "dapo",
     "line": null,
-    "url": "https://github.com/verl-project/verl-recipe/tree/385df518835f5f68d33964cf06cba86646d18f74/dapo"
+    "url": "https://github.com/verl-project/verl-recipe/tree/d0c3723980b98543b00d0e9feb4c0379dbcf808e/dapo"
    }
   ],
   "openrlhf": [
@@ -244,8 +244,8 @@
     "tier": "option",
     "setting": "use_dynamic_sampling",
     "path": "nemo_rl/algorithms/grpo.py",
-    "line": 456,
-    "url": "https://github.com/NVIDIA-NeMo/RL/blob/02eb4d9335f596a105557e9b7547965ada6f8213/nemo_rl/algorithms/grpo.py#L456"
+    "line": 466,
+    "url": "https://github.com/NVIDIA-NeMo/RL/blob/524507edffbdb063e45a21059a2586a273c88095/nemo_rl/algorithms/grpo.py#L466"
    }
   ],
   "roll": [
@@ -255,7 +255,7 @@
     "setting": "difficulty_mask",
     "path": "roll/pipeline/rlvr/rlvr_config.py",
     "line": 149,
-    "url": "https://github.com/alibaba/ROLL/blob/601c24422668167398de317ab48019e50faaf6ec/roll/pipeline/rlvr/rlvr_config.py#L149"
+    "url": "https://github.com/alibaba/ROLL/blob/cbc9af8463e99c2f0df5171229b8c465efcdb5d5/roll/pipeline/rlvr/rlvr_config.py#L149"
    }
   ],
   "slime": [
@@ -265,7 +265,7 @@
     "setting": "--dynamic-sampling-filter-path",
     "path": "slime/utils/arguments.py",
     "line": 493,
-    "url": "https://github.com/THUDM/slime/blob/e3b669fd1919b12e9c30749cbb11becfd6a271ce/slime/utils/arguments.py#L493"
+    "url": "https://github.com/THUDM/slime/blob/8ec3d9edd9d19ac08e989770dad502f9e3d4db89/slime/utils/arguments.py#L493"
    }
   ],
   "areal": [
@@ -274,8 +274,8 @@
     "tier": "option",
     "setting": "dynamic_bs",
     "path": "areal/api/cli_args.py",
-    "line": 4541,
-    "url": "https://github.com/inclusionAI/AReaL/blob/7d685f5c87abbadf5ade6df44ad2a2cb316f283c/areal/api/cli_args.py#L4541"
+    "line": 4699,
+    "url": "https://github.com/inclusionAI/AReaL/blob/703b8ceb2def44e1b35b8f4fd6e55c27c0aa12fc/areal/api/cli_args.py#L4699"
    },
    {
     "token": "dapo_dynamic_bs",
@@ -283,7 +283,7 @@
     "setting": null,
     "path": "examples/math/gsm8k_dapo_dynamic_bs.yaml",
     "line": null,
-    "url": "https://github.com/inclusionAI/AReaL/blob/7d685f5c87abbadf5ade6df44ad2a2cb316f283c/examples/math/gsm8k_dapo_dynamic_bs.yaml"
+    "url": "https://github.com/inclusionAI/AReaL/blob/703b8ceb2def44e1b35b8f4fd6e55c27c0aa12fc/examples/math/gsm8k_dapo_dynamic_bs.yaml"
    }
   ]
  },
@@ -294,8 +294,8 @@
     "tier": "default",
     "setting": "beta=0.0",
     "path": "trl/trainer/grpo_config.py",
-    "line": 704,
-    "url": "https://github.com/huggingface/trl/blob/a66875527e6082e1cfc3701279484eed19c56177/trl/trainer/grpo_config.py#L704"
+    "line": 707,
+    "url": "https://github.com/huggingface/trl/blob/ddadb307b55c8b358d12a8c9d6034bb278f4f705/trl/trainer/grpo_config.py#L707"
    }
   ]
  },
@@ -307,7 +307,7 @@
     "setting": "reward.reward_kwargs.overlong_buffer_cfg",
     "path": "verl/experimental/reward_loop/reward_manager/dapo.py",
     "line": 33,
-    "url": "https://github.com/volcengine/verl/blob/d831e7e4ea88360649aee4d8aa29da8ec5b5cfa8/verl/experimental/reward_loop/reward_manager/dapo.py#L33"
+    "url": "https://github.com/volcengine/verl/blob/b75dd5f03e3292ea4c719f63aa7dc0146ab34a37/verl/experimental/reward_loop/reward_manager/dapo.py#L33"
    },
    {
     "token": "dapo",
@@ -315,7 +315,7 @@
     "setting": null,
     "path": "dapo",
     "line": null,
-    "url": "https://github.com/verl-project/verl-recipe/tree/385df518835f5f68d33964cf06cba86646d18f74/dapo"
+    "url": "https://github.com/verl-project/verl-recipe/tree/d0c3723980b98543b00d0e9feb4c0379dbcf808e/dapo"
    }
   ],
   "trl": [
@@ -324,8 +324,8 @@
     "tier": "option",
     "setting": "mask_truncated_completions",
     "path": "trl/trainer/grpo_config.py",
-    "line": 859,
-    "url": "https://github.com/huggingface/trl/blob/a66875527e6082e1cfc3701279484eed19c56177/trl/trainer/grpo_config.py#L859"
+    "line": 858,
+    "url": "https://github.com/huggingface/trl/blob/ddadb307b55c8b358d12a8c9d6034bb278f4f705/trl/trainer/grpo_config.py#L858"
    }
   ],
   "openrlhf": [
@@ -344,8 +344,8 @@
     "tier": "option",
     "setting": "overlong_filtering",
     "path": "nemo_rl/algorithms/grpo.py",
-    "line": 395,
-    "url": "https://github.com/NVIDIA-NeMo/RL/blob/02eb4d9335f596a105557e9b7547965ada6f8213/nemo_rl/algorithms/grpo.py#L395"
+    "line": 401,
+    "url": "https://github.com/NVIDIA-NeMo/RL/blob/524507edffbdb063e45a21059a2586a273c88095/nemo_rl/algorithms/grpo.py#L401"
    }
   ],
   "areal": [
@@ -354,8 +354,8 @@
     "tier": "option",
     "setting": "overlong_reward_penalty",
     "path": "areal/api/cli_args.py",
-    "line": 2061,
-    "url": "https://github.com/inclusionAI/AReaL/blob/7d685f5c87abbadf5ade6df44ad2a2cb316f283c/areal/api/cli_args.py#L2061"
+    "line": 2163,
+    "url": "https://github.com/inclusionAI/AReaL/blob/703b8ceb2def44e1b35b8f4fd6e55c27c0aa12fc/areal/api/cli_args.py#L2163"
    }
   ]
  },
@@ -367,7 +367,7 @@
     "setting": null,
     "path": "dapo",
     "line": null,
-    "url": "https://github.com/verl-project/verl-recipe/tree/385df518835f5f68d33964cf06cba86646d18f74/dapo"
+    "url": "https://github.com/verl-project/verl-recipe/tree/d0c3723980b98543b00d0e9feb4c0379dbcf808e/dapo"
    }
   ],
   "trl": [
@@ -376,16 +376,16 @@
     "tier": "core",
     "setting": "dapo",
     "path": "trl/trainer/grpo_trainer.py",
-    "line": 998,
-    "url": "https://github.com/huggingface/trl/blob/a66875527e6082e1cfc3701279484eed19c56177/trl/trainer/grpo_trainer.py#L998"
+    "line": 1017,
+    "url": "https://github.com/huggingface/trl/blob/ddadb307b55c8b358d12a8c9d6034bb278f4f705/trl/trainer/grpo_trainer.py#L1017"
    },
    {
     "token": "loss_type=dapo",
     "tier": "default",
     "setting": "loss_type=dapo",
     "path": "trl/trainer/grpo_config.py",
-    "line": 824,
-    "url": "https://github.com/huggingface/trl/blob/a66875527e6082e1cfc3701279484eed19c56177/trl/trainer/grpo_config.py#L824"
+    "line": 827,
+    "url": "https://github.com/huggingface/trl/blob/ddadb307b55c8b358d12a8c9d6034bb278f4f705/trl/trainer/grpo_config.py#L827"
    }
   ],
   "nemo-rl": [
@@ -394,8 +394,8 @@
     "tier": "option",
     "setting": "token_level_loss",
     "path": "nemo_rl/utils/outdated_config_checks.py",
-    "line": 336,
-    "url": "https://github.com/NVIDIA-NeMo/RL/blob/02eb4d9335f596a105557e9b7547965ada6f8213/nemo_rl/utils/outdated_config_checks.py#L336"
+    "line": 367,
+    "url": "https://github.com/NVIDIA-NeMo/RL/blob/524507edffbdb063e45a21059a2586a273c88095/nemo_rl/utils/outdated_config_checks.py#L367"
    }
   ],
   "roll": [
@@ -405,7 +405,7 @@
     "setting": "token-mean",
     "path": "roll/configs/base_config.py",
     "line": 622,
-    "url": "https://github.com/alibaba/ROLL/blob/601c24422668167398de317ab48019e50faaf6ec/roll/configs/base_config.py#L622"
+    "url": "https://github.com/alibaba/ROLL/blob/cbc9af8463e99c2f0df5171229b8c465efcdb5d5/roll/configs/base_config.py#L622"
    }
   ],
   "slime": [
@@ -415,7 +415,7 @@
     "setting": "--calculate-per-token-loss",
     "path": "slime/utils/arguments.py",
     "line": 1002,
-    "url": "https://github.com/THUDM/slime/blob/e3b669fd1919b12e9c30749cbb11becfd6a271ce/slime/utils/arguments.py#L1002"
+    "url": "https://github.com/THUDM/slime/blob/8ec3d9edd9d19ac08e989770dad502f9e3d4db89/slime/utils/arguments.py#L1002"
    }
   ]
  },
@@ -427,7 +427,7 @@
     "setting": "stop_properly_penalty_coef",
     "path": "nemo_rl/algorithms/reward_functions.py",
     "line": 49,
-    "url": "https://github.com/NVIDIA-NeMo/RL/blob/02eb4d9335f596a105557e9b7547965ada6f8213/nemo_rl/algorithms/reward_functions.py#L49"
+    "url": "https://github.com/NVIDIA-NeMo/RL/blob/524507edffbdb063e45a21059a2586a273c88095/nemo_rl/algorithms/reward_functions.py#L49"
    }
   ]
  },
@@ -438,16 +438,16 @@
     "tier": "core",
     "setting": "dppo_kl",
     "path": "verl/trainer/ppo/core_algos.py",
-    "line": 1460,
-    "url": "https://github.com/volcengine/verl/blob/d831e7e4ea88360649aee4d8aa29da8ec5b5cfa8/verl/trainer/ppo/core_algos.py#L1460"
+    "line": 1466,
+    "url": "https://github.com/volcengine/verl/blob/b75dd5f03e3292ea4c719f63aa7dc0146ab34a37/verl/trainer/ppo/core_algos.py#L1466"
    },
    {
     "token": "dppo_tv",
     "tier": "core",
     "setting": "dppo_tv",
     "path": "verl/trainer/ppo/core_algos.py",
-    "line": 1379,
-    "url": "https://github.com/volcengine/verl/blob/d831e7e4ea88360649aee4d8aa29da8ec5b5cfa8/verl/trainer/ppo/core_algos.py#L1379"
+    "line": 1385,
+    "url": "https://github.com/volcengine/verl/blob/b75dd5f03e3292ea4c719f63aa7dc0146ab34a37/verl/trainer/ppo/core_algos.py#L1385"
    }
   ]
  },
@@ -459,15 +459,15 @@
     "setting": "seq-mean-token-sum-norm",
     "path": "verl/trainer/ppo/core_algos.py",
     "line": 1163,
-    "url": "https://github.com/volcengine/verl/blob/d831e7e4ea88360649aee4d8aa29da8ec5b5cfa8/verl/trainer/ppo/core_algos.py#L1163"
+    "url": "https://github.com/volcengine/verl/blob/b75dd5f03e3292ea4c719f63aa7dc0146ab34a37/verl/trainer/ppo/core_algos.py#L1163"
    },
    {
     "token": "norm_adv_by_std_in_grpo",
     "tier": "option",
     "setting": "norm_adv_by_std_in_grpo",
     "path": "verl/trainer/config/algorithm.py",
-    "line": 737,
-    "url": "https://github.com/volcengine/verl/blob/d831e7e4ea88360649aee4d8aa29da8ec5b5cfa8/verl/trainer/config/algorithm.py#L737"
+    "line": 102,
+    "url": "https://github.com/volcengine/verl/blob/b75dd5f03e3292ea4c719f63aa7dc0146ab34a37/verl/trainer/config/algorithm.py#L102"
    }
   ],
   "trl": [
@@ -476,16 +476,16 @@
     "tier": "core",
     "setting": "dr_grpo",
     "path": "trl/trainer/grpo_trainer.py",
-    "line": 998,
-    "url": "https://github.com/huggingface/trl/blob/a66875527e6082e1cfc3701279484eed19c56177/trl/trainer/grpo_trainer.py#L998"
+    "line": 1017,
+    "url": "https://github.com/huggingface/trl/blob/ddadb307b55c8b358d12a8c9d6034bb278f4f705/trl/trainer/grpo_trainer.py#L1017"
    },
    {
     "token": "scale_rewards",
     "tier": "option",
     "setting": "scale_rewards",
     "path": "trl/trainer/grpo_config.py",
-    "line": 812,
-    "url": "https://github.com/huggingface/trl/blob/a66875527e6082e1cfc3701279484eed19c56177/trl/trainer/grpo_config.py#L812"
+    "line": 815,
+    "url": "https://github.com/huggingface/trl/blob/ddadb307b55c8b358d12a8c9d6034bb278f4f705/trl/trainer/grpo_config.py#L815"
    }
   ],
   "openrlhf": [
@@ -513,7 +513,7 @@
     "setting": "seq-mean-token-sum-norm",
     "path": "roll/configs/base_config.py",
     "line": 622,
-    "url": "https://github.com/alibaba/ROLL/blob/601c24422668167398de317ab48019e50faaf6ec/roll/configs/base_config.py#L622"
+    "url": "https://github.com/alibaba/ROLL/blob/cbc9af8463e99c2f0df5171229b8c465efcdb5d5/roll/configs/base_config.py#L622"
    }
   ],
   "slime": [
@@ -523,7 +523,7 @@
     "setting": "--disable-grpo-std-normalization",
     "path": "slime/utils/arguments.py",
     "line": 1129,
-    "url": "https://github.com/THUDM/slime/blob/e3b669fd1919b12e9c30749cbb11becfd6a271ce/slime/utils/arguments.py#L1129"
+    "url": "https://github.com/THUDM/slime/blob/8ec3d9edd9d19ac08e989770dad502f9e3d4db89/slime/utils/arguments.py#L1129"
    }
   ],
   "areal": [
@@ -533,7 +533,7 @@
     "setting": null,
     "path": "examples/math/gsm8k_drgrpo.yaml",
     "line": null,
-    "url": "https://github.com/inclusionAI/AReaL/blob/7d685f5c87abbadf5ade6df44ad2a2cb316f283c/examples/math/gsm8k_drgrpo.yaml"
+    "url": "https://github.com/inclusionAI/AReaL/blob/703b8ceb2def44e1b35b8f4fd6e55c27c0aa12fc/examples/math/gsm8k_drgrpo.yaml"
    }
   ]
  },
@@ -544,8 +544,8 @@
     "tier": "core",
     "setting": "dro",
     "path": "verl/trainer/ppo/core_algos.py",
-    "line": 2014,
-    "url": "https://github.com/volcengine/verl/blob/d831e7e4ea88360649aee4d8aa29da8ec5b5cfa8/verl/trainer/ppo/core_algos.py#L2014"
+    "line": 2020,
+    "url": "https://github.com/volcengine/verl/blob/b75dd5f03e3292ea4c719f63aa7dc0146ab34a37/verl/trainer/ppo/core_algos.py#L2020"
    }
   ]
  },
@@ -556,8 +556,8 @@
     "tier": "option",
     "setting": "clip_ratio_c",
     "path": "verl/workers/config/actor.py",
-    "line": 160,
-    "url": "https://github.com/volcengine/verl/blob/d831e7e4ea88360649aee4d8aa29da8ec5b5cfa8/verl/workers/config/actor.py#L160"
+    "line": 161,
+    "url": "https://github.com/volcengine/verl/blob/b75dd5f03e3292ea4c719f63aa7dc0146ab34a37/verl/workers/config/actor.py#L161"
    }
   ],
   "openrlhf": [
@@ -577,7 +577,7 @@
     "setting": "ratio_clip_c",
     "path": "nemo_rl/algorithms/loss/clipped_pg.py",
     "line": 140,
-    "url": "https://github.com/NVIDIA-NeMo/RL/blob/02eb4d9335f596a105557e9b7547965ada6f8213/nemo_rl/algorithms/loss/clipped_pg.py#L140"
+    "url": "https://github.com/NVIDIA-NeMo/RL/blob/524507edffbdb063e45a21059a2586a273c88095/nemo_rl/algorithms/loss/clipped_pg.py#L140"
    }
   ],
   "roll": [
@@ -587,7 +587,7 @@
     "setting": "dual_clip_loss",
     "path": "roll/configs/base_config.py",
     "line": 625,
-    "url": "https://github.com/alibaba/ROLL/blob/601c24422668167398de317ab48019e50faaf6ec/roll/configs/base_config.py#L625"
+    "url": "https://github.com/alibaba/ROLL/blob/cbc9af8463e99c2f0df5171229b8c465efcdb5d5/roll/configs/base_config.py#L625"
    }
   ],
   "slime": [
@@ -597,7 +597,7 @@
     "setting": "--eps-clip-c",
     "path": "slime/utils/arguments.py",
     "line": 1025,
-    "url": "https://github.com/THUDM/slime/blob/e3b669fd1919b12e9c30749cbb11becfd6a271ce/slime/utils/arguments.py#L1025"
+    "url": "https://github.com/THUDM/slime/blob/8ec3d9edd9d19ac08e989770dad502f9e3d4db89/slime/utils/arguments.py#L1025"
    }
   ],
   "areal": [
@@ -606,8 +606,8 @@
     "tier": "option",
     "setting": "c_clip",
     "path": "areal/api/cli_args.py",
-    "line": 2039,
-    "url": "https://github.com/inclusionAI/AReaL/blob/7d685f5c87abbadf5ade6df44ad2a2cb316f283c/areal/api/cli_args.py#L2039"
+    "line": 2141,
+    "url": "https://github.com/inclusionAI/AReaL/blob/703b8ceb2def44e1b35b8f4fd6e55c27c0aa12fc/areal/api/cli_args.py#L2141"
    }
   ]
  },
@@ -619,7 +619,7 @@
     "setting": null,
     "path": "echo",
     "line": null,
-    "url": "https://github.com/verl-project/verl-recipe/tree/385df518835f5f68d33964cf06cba86646d18f74/echo"
+    "url": "https://github.com/verl-project/verl-recipe/tree/d0c3723980b98543b00d0e9feb4c0379dbcf808e/echo"
    }
   ]
  },
@@ -630,16 +630,16 @@
     "tier": "core",
     "setting": "clip_cov",
     "path": "verl/trainer/ppo/core_algos.py",
-    "line": 1743,
-    "url": "https://github.com/volcengine/verl/blob/d831e7e4ea88360649aee4d8aa29da8ec5b5cfa8/verl/trainer/ppo/core_algos.py#L1743"
+    "line": 1749,
+    "url": "https://github.com/volcengine/verl/blob/b75dd5f03e3292ea4c719f63aa7dc0146ab34a37/verl/trainer/ppo/core_algos.py#L1749"
    },
    {
     "token": "kl_cov",
     "tier": "core",
     "setting": "kl_cov",
     "path": "verl/trainer/ppo/core_algos.py",
-    "line": 1848,
-    "url": "https://github.com/volcengine/verl/blob/d831e7e4ea88360649aee4d8aa29da8ec5b5cfa8/verl/trainer/ppo/core_algos.py#L1848"
+    "line": 1854,
+    "url": "https://github.com/volcengine/verl/blob/b75dd5f03e3292ea4c719f63aa7dc0146ab34a37/verl/trainer/ppo/core_algos.py#L1854"
    },
    {
     "token": "entropy",
@@ -647,7 +647,7 @@
     "setting": null,
     "path": "entropy",
     "line": null,
-    "url": "https://github.com/verl-project/verl-recipe/tree/385df518835f5f68d33964cf06cba86646d18f74/entropy"
+    "url": "https://github.com/verl-project/verl-recipe/tree/d0c3723980b98543b00d0e9feb4c0379dbcf808e/entropy"
    }
   ]
  },
@@ -659,7 +659,7 @@
     "setting": null,
     "path": "fapo",
     "line": null,
-    "url": "https://github.com/verl-project/verl-recipe/tree/385df518835f5f68d33964cf06cba86646d18f74/fapo"
+    "url": "https://github.com/verl-project/verl-recipe/tree/d0c3723980b98543b00d0e9feb4c0379dbcf808e/fapo"
    }
   ]
  },
@@ -683,7 +683,7 @@
     "setting": null,
     "path": "flowrl",
     "line": null,
-    "url": "https://github.com/verl-project/verl-recipe/tree/385df518835f5f68d33964cf06cba86646d18f74/flowrl"
+    "url": "https://github.com/verl-project/verl-recipe/tree/d0c3723980b98543b00d0e9feb4c0379dbcf808e/flowrl"
    }
   ]
  },
@@ -695,7 +695,7 @@
     "setting": "gdpo",
     "path": "verl/trainer/ppo/core_algos.py",
     "line": 110,
-    "url": "https://github.com/volcengine/verl/blob/d831e7e4ea88360649aee4d8aa29da8ec5b5cfa8/verl/trainer/ppo/core_algos.py#L110"
+    "url": "https://github.com/volcengine/verl/blob/b75dd5f03e3292ea4c719f63aa7dc0146ab34a37/verl/trainer/ppo/core_algos.py#L110"
    }
   ],
   "trl": [
@@ -704,8 +704,8 @@
     "tier": "option",
     "setting": "multi_objective_aggregation",
     "path": "trl/trainer/grpo_config.py",
-    "line": 800,
-    "url": "https://github.com/huggingface/trl/blob/a66875527e6082e1cfc3701279484eed19c56177/trl/trainer/grpo_config.py#L800"
+    "line": 803,
+    "url": "https://github.com/huggingface/trl/blob/ddadb307b55c8b358d12a8c9d6034bb278f4f705/trl/trainer/grpo_config.py#L803"
    }
   ],
   "nemo-rl": [
@@ -714,8 +714,8 @@
     "tier": "core",
     "setting": "gdpo",
     "path": "nemo_rl/algorithms/advantage_estimator.py",
-    "line": 63,
-    "url": "https://github.com/NVIDIA-NeMo/RL/blob/02eb4d9335f596a105557e9b7547965ada6f8213/nemo_rl/algorithms/advantage_estimator.py#L63"
+    "line": 64,
+    "url": "https://github.com/NVIDIA-NeMo/RL/blob/524507edffbdb063e45a21059a2586a273c88095/nemo_rl/algorithms/advantage_estimator.py#L64"
    }
   ]
  },
@@ -727,7 +727,7 @@
     "setting": "gigpo",
     "path": "roll/configs/base_config.py",
     "line": 598,
-    "url": "https://github.com/alibaba/ROLL/blob/601c24422668167398de317ab48019e50faaf6ec/roll/configs/base_config.py#L598"
+    "url": "https://github.com/alibaba/ROLL/blob/cbc9af8463e99c2f0df5171229b8c465efcdb5d5/roll/configs/base_config.py#L598"
    }
   ]
  },
@@ -738,8 +738,8 @@
     "tier": "core",
     "setting": "geo_mean",
     "path": "verl/trainer/ppo/core_algos.py",
-    "line": 1928,
-    "url": "https://github.com/volcengine/verl/blob/d831e7e4ea88360649aee4d8aa29da8ec5b5cfa8/verl/trainer/ppo/core_algos.py#L1928"
+    "line": 1934,
+    "url": "https://github.com/volcengine/verl/blob/b75dd5f03e3292ea4c719f63aa7dc0146ab34a37/verl/trainer/ppo/core_algos.py#L1934"
    }
   ],
   "trl": [
@@ -749,7 +749,7 @@
     "setting": null,
     "path": "trl/experimental/gmpo",
     "line": null,
-    "url": "https://github.com/huggingface/trl/tree/a66875527e6082e1cfc3701279484eed19c56177/trl/experimental/gmpo"
+    "url": "https://github.com/huggingface/trl/tree/ddadb307b55c8b358d12a8c9d6034bb278f4f705/trl/experimental/gmpo"
    }
   ]
  },
@@ -761,7 +761,7 @@
     "setting": "gpg",
     "path": "verl/trainer/ppo/core_algos.py",
     "line": 105,
-    "url": "https://github.com/volcengine/verl/blob/d831e7e4ea88360649aee4d8aa29da8ec5b5cfa8/verl/trainer/ppo/core_algos.py#L105"
+    "url": "https://github.com/volcengine/verl/blob/b75dd5f03e3292ea4c719f63aa7dc0146ab34a37/verl/trainer/ppo/core_algos.py#L105"
    }
   ]
  },
@@ -773,7 +773,7 @@
     "setting": "grpo",
     "path": "verl/trainer/ppo/core_algos.py",
     "line": 98,
-    "url": "https://github.com/volcengine/verl/blob/d831e7e4ea88360649aee4d8aa29da8ec5b5cfa8/verl/trainer/ppo/core_algos.py#L98"
+    "url": "https://github.com/volcengine/verl/blob/b75dd5f03e3292ea4c719f63aa7dc0146ab34a37/verl/trainer/ppo/core_algos.py#L98"
    },
    {
     "token": "grpo_vectorized",
@@ -781,7 +781,7 @@
     "setting": "grpo_vectorized",
     "path": "verl/trainer/ppo/core_algos.py",
     "line": 107,
-    "url": "https://github.com/volcengine/verl/blob/d831e7e4ea88360649aee4d8aa29da8ec5b5cfa8/verl/trainer/ppo/core_algos.py#L107"
+    "url": "https://github.com/volcengine/verl/blob/b75dd5f03e3292ea4c719f63aa7dc0146ab34a37/verl/trainer/ppo/core_algos.py#L107"
    },
    {
     "token": "seq-mean-token-mean",
@@ -789,15 +789,15 @@
     "setting": "seq-mean-token-mean",
     "path": "verl/trainer/ppo/core_algos.py",
     "line": 1194,
-    "url": "https://github.com/volcengine/verl/blob/d831e7e4ea88360649aee4d8aa29da8ec5b5cfa8/verl/trainer/ppo/core_algos.py#L1194"
+    "url": "https://github.com/volcengine/verl/blob/b75dd5f03e3292ea4c719f63aa7dc0146ab34a37/verl/trainer/ppo/core_algos.py#L1194"
    },
    {
     "token": "use_kl_loss",
     "tier": "option",
     "setting": "use_kl_loss",
     "path": "verl/workers/config/actor.py",
-    "line": 168,
-    "url": "https://github.com/volcengine/verl/blob/d831e7e4ea88360649aee4d8aa29da8ec5b5cfa8/verl/workers/config/actor.py#L168"
+    "line": 169,
+    "url": "https://github.com/volcengine/verl/blob/b75dd5f03e3292ea4c719f63aa7dc0146ab34a37/verl/workers/config/actor.py#L169"
    }
   ],
   "trl": [
@@ -807,23 +807,23 @@
     "setting": null,
     "path": "trl/trainer/grpo_trainer.py",
     "line": null,
-    "url": "https://github.com/huggingface/trl/blob/a66875527e6082e1cfc3701279484eed19c56177/trl/trainer/grpo_trainer.py"
+    "url": "https://github.com/huggingface/trl/blob/ddadb307b55c8b358d12a8c9d6034bb278f4f705/trl/trainer/grpo_trainer.py"
    },
    {
     "token": "grpo",
     "tier": "core",
     "setting": "grpo",
     "path": "trl/trainer/grpo_trainer.py",
-    "line": 295,
-    "url": "https://github.com/huggingface/trl/blob/a66875527e6082e1cfc3701279484eed19c56177/trl/trainer/grpo_trainer.py#L295"
+    "line": 296,
+    "url": "https://github.com/huggingface/trl/blob/ddadb307b55c8b358d12a8c9d6034bb278f4f705/trl/trainer/grpo_trainer.py#L296"
    },
    {
     "token": "num_iterations",
     "tier": "option",
     "setting": "num_iterations",
     "path": "trl/trainer/grpo_config.py",
-    "line": 712,
-    "url": "https://github.com/huggingface/trl/blob/a66875527e6082e1cfc3701279484eed19c56177/trl/trainer/grpo_config.py#L712"
+    "line": 715,
+    "url": "https://github.com/huggingface/trl/blob/ddadb307b55c8b358d12a8c9d6034bb278f4f705/trl/trainer/grpo_config.py#L715"
    }
   ],
   "openrlhf": [
@@ -842,16 +842,16 @@
     "tier": "core",
     "setting": "grpo",
     "path": "nemo_rl/algorithms/advantage_estimator.py",
-    "line": 873,
-    "url": "https://github.com/NVIDIA-NeMo/RL/blob/02eb4d9335f596a105557e9b7547965ada6f8213/nemo_rl/algorithms/advantage_estimator.py#L873"
+    "line": 85,
+    "url": "https://github.com/NVIDIA-NeMo/RL/blob/524507edffbdb063e45a21059a2586a273c88095/nemo_rl/algorithms/advantage_estimator.py#L85"
    },
    {
     "token": "grpo_train",
     "tier": "option",
     "setting": null,
     "path": "nemo_rl/algorithms/grpo.py",
-    "line": 4955,
-    "url": "https://github.com/NVIDIA-NeMo/RL/blob/02eb4d9335f596a105557e9b7547965ada6f8213/nemo_rl/algorithms/grpo.py#L4955"
+    "line": 5067,
+    "url": "https://github.com/NVIDIA-NeMo/RL/blob/524507edffbdb063e45a21059a2586a273c88095/nemo_rl/algorithms/grpo.py#L5067"
    }
   ],
   "roll": [
@@ -861,7 +861,7 @@
     "setting": "grpo",
     "path": "roll/configs/base_config.py",
     "line": 598,
-    "url": "https://github.com/alibaba/ROLL/blob/601c24422668167398de317ab48019e50faaf6ec/roll/configs/base_config.py#L598"
+    "url": "https://github.com/alibaba/ROLL/blob/cbc9af8463e99c2f0df5171229b8c465efcdb5d5/roll/configs/base_config.py#L598"
    },
    {
     "token": "seq-mean-token-mean",
@@ -869,7 +869,7 @@
     "setting": "seq-mean-token-mean",
     "path": "roll/configs/base_config.py",
     "line": 622,
-    "url": "https://github.com/alibaba/ROLL/blob/601c24422668167398de317ab48019e50faaf6ec/roll/configs/base_config.py#L622"
+    "url": "https://github.com/alibaba/ROLL/blob/cbc9af8463e99c2f0df5171229b8c465efcdb5d5/roll/configs/base_config.py#L622"
    },
    {
     "token": "use_kl_loss",
@@ -877,7 +877,7 @@
     "setting": "use_kl_loss",
     "path": "roll/configs/base_config.py",
     "line": 619,
-    "url": "https://github.com/alibaba/ROLL/blob/601c24422668167398de317ab48019e50faaf6ec/roll/configs/base_config.py#L619"
+    "url": "https://github.com/alibaba/ROLL/blob/cbc9af8463e99c2f0df5171229b8c465efcdb5d5/roll/configs/base_config.py#L619"
    }
   ],
   "slime": [
@@ -887,7 +887,7 @@
     "setting": "grpo",
     "path": "slime/utils/arguments.py",
     "line": 1067,
-    "url": "https://github.com/THUDM/slime/blob/e3b669fd1919b12e9c30749cbb11becfd6a271ce/slime/utils/arguments.py#L1067"
+    "url": "https://github.com/THUDM/slime/blob/8ec3d9edd9d19ac08e989770dad502f9e3d4db89/slime/utils/arguments.py#L1067"
    },
    {
     "token": "use_kl_loss",
@@ -895,7 +895,7 @@
     "setting": "--use-kl-loss",
     "path": "slime/utils/arguments.py",
     "line": 1104,
-    "url": "https://github.com/THUDM/slime/blob/e3b669fd1919b12e9c30749cbb11becfd6a271ce/slime/utils/arguments.py#L1104"
+    "url": "https://github.com/THUDM/slime/blob/8ec3d9edd9d19ac08e989770dad502f9e3d4db89/slime/utils/arguments.py#L1104"
    }
   ],
   "areal": [
@@ -905,7 +905,7 @@
     "setting": null,
     "path": "examples/math/gsm8k_grpo.yaml",
     "line": null,
-    "url": "https://github.com/inclusionAI/AReaL/blob/7d685f5c87abbadf5ade6df44ad2a2cb316f283c/examples/math/gsm8k_grpo.yaml"
+    "url": "https://github.com/inclusionAI/AReaL/blob/703b8ceb2def44e1b35b8f4fd6e55c27c0aa12fc/examples/math/gsm8k_grpo.yaml"
    },
    {
     "token": "grpo_awex_colocate",
@@ -913,7 +913,7 @@
     "setting": null,
     "path": "examples/math/gsm8k_grpo_awex_colocate.yaml",
     "line": null,
-    "url": "https://github.com/inclusionAI/AReaL/blob/7d685f5c87abbadf5ade6df44ad2a2cb316f283c/examples/math/gsm8k_grpo_awex_colocate.yaml"
+    "url": "https://github.com/inclusionAI/AReaL/blob/703b8ceb2def44e1b35b8f4fd6e55c27c0aa12fc/examples/math/gsm8k_grpo_awex_colocate.yaml"
    },
    {
     "token": "grpo_cpu",
@@ -921,7 +921,7 @@
     "setting": null,
     "path": "examples/math/gsm8k_grpo_cpu.yaml",
     "line": null,
-    "url": "https://github.com/inclusionAI/AReaL/blob/7d685f5c87abbadf5ade6df44ad2a2cb316f283c/examples/math/gsm8k_grpo_cpu.yaml"
+    "url": "https://github.com/inclusionAI/AReaL/blob/703b8ceb2def44e1b35b8f4fd6e55c27c0aa12fc/examples/math/gsm8k_grpo_cpu.yaml"
    },
    {
     "token": "grpo_lora",
@@ -929,7 +929,7 @@
     "setting": null,
     "path": "examples/math/gsm8k_grpo_lora.yaml",
     "line": null,
-    "url": "https://github.com/inclusionAI/AReaL/blob/7d685f5c87abbadf5ade6df44ad2a2cb316f283c/examples/math/gsm8k_grpo_lora.yaml"
+    "url": "https://github.com/inclusionAI/AReaL/blob/703b8ceb2def44e1b35b8f4fd6e55c27c0aa12fc/examples/math/gsm8k_grpo_lora.yaml"
    },
    {
     "token": "grpo_megatron",
@@ -937,7 +937,7 @@
     "setting": null,
     "path": "examples/math/gsm8k_grpo_megatron.yaml",
     "line": null,
-    "url": "https://github.com/inclusionAI/AReaL/blob/7d685f5c87abbadf5ade6df44ad2a2cb316f283c/examples/math/gsm8k_grpo_megatron.yaml"
+    "url": "https://github.com/inclusionAI/AReaL/blob/703b8ceb2def44e1b35b8f4fd6e55c27c0aa12fc/examples/math/gsm8k_grpo_megatron.yaml"
    },
    {
     "token": "grpo_megatron_fp8",
@@ -945,7 +945,7 @@
     "setting": null,
     "path": "examples/math/gsm8k_grpo_megatron_fp8.yaml",
     "line": null,
-    "url": "https://github.com/inclusionAI/AReaL/blob/7d685f5c87abbadf5ade6df44ad2a2cb316f283c/examples/math/gsm8k_grpo_megatron_fp8.yaml"
+    "url": "https://github.com/inclusionAI/AReaL/blob/703b8ceb2def44e1b35b8f4fd6e55c27c0aa12fc/examples/math/gsm8k_grpo_megatron_fp8.yaml"
    },
    {
     "token": "grpo_megatron_lora",
@@ -953,7 +953,7 @@
     "setting": null,
     "path": "examples/math/gsm8k_grpo_megatron_lora.yaml",
     "line": null,
-    "url": "https://github.com/inclusionAI/AReaL/blob/7d685f5c87abbadf5ade6df44ad2a2cb316f283c/examples/math/gsm8k_grpo_megatron_lora.yaml"
+    "url": "https://github.com/inclusionAI/AReaL/blob/703b8ceb2def44e1b35b8f4fd6e55c27c0aa12fc/examples/math/gsm8k_grpo_megatron_lora.yaml"
    },
    {
     "token": "grpo_megatron_lora_moe",
@@ -961,7 +961,7 @@
     "setting": null,
     "path": "examples/math/gsm8k_grpo_megatron_lora_moe.yaml",
     "line": null,
-    "url": "https://github.com/inclusionAI/AReaL/blob/7d685f5c87abbadf5ade6df44ad2a2cb316f283c/examples/math/gsm8k_grpo_megatron_lora_moe.yaml"
+    "url": "https://github.com/inclusionAI/AReaL/blob/703b8ceb2def44e1b35b8f4fd6e55c27c0aa12fc/examples/math/gsm8k_grpo_megatron_lora_moe.yaml"
    },
    {
     "token": "grpo_npu",
@@ -969,7 +969,7 @@
     "setting": null,
     "path": "examples/math/gsm8k_grpo_npu.yaml",
     "line": null,
-    "url": "https://github.com/inclusionAI/AReaL/blob/7d685f5c87abbadf5ade6df44ad2a2cb316f283c/examples/math/gsm8k_grpo_npu.yaml"
+    "url": "https://github.com/inclusionAI/AReaL/blob/703b8ceb2def44e1b35b8f4fd6e55c27c0aa12fc/examples/math/gsm8k_grpo_npu.yaml"
    }
   ]
  },
@@ -980,8 +980,8 @@
     "tier": "core",
     "setting": "gspo",
     "path": "verl/trainer/ppo/core_algos.py",
-    "line": 1545,
-    "url": "https://github.com/volcengine/verl/blob/d831e7e4ea88360649aee4d8aa29da8ec5b5cfa8/verl/trainer/ppo/core_algos.py#L1545"
+    "line": 1551,
+    "url": "https://github.com/volcengine/verl/blob/b75dd5f03e3292ea4c719f63aa7dc0146ab34a37/verl/trainer/ppo/core_algos.py#L1551"
    }
   ],
   "trl": [
@@ -990,8 +990,8 @@
     "tier": "option",
     "setting": "importance_sampling_level",
     "path": "trl/trainer/grpo_config.py",
-    "line": 783,
-    "url": "https://github.com/huggingface/trl/blob/a66875527e6082e1cfc3701279484eed19c56177/trl/trainer/grpo_config.py#L783"
+    "line": 786,
+    "url": "https://github.com/huggingface/trl/blob/ddadb307b55c8b358d12a8c9d6034bb278f4f705/trl/trainer/grpo_config.py#L786"
    }
   ],
   "openrlhf": [
@@ -1011,7 +1011,7 @@
     "setting": "sequence_level_importance_ratios",
     "path": "nemo_rl/algorithms/loss/clipped_pg.py",
     "line": 143,
-    "url": "https://github.com/NVIDIA-NeMo/RL/blob/02eb4d9335f596a105557e9b7547965ada6f8213/nemo_rl/algorithms/loss/clipped_pg.py#L143"
+    "url": "https://github.com/NVIDIA-NeMo/RL/blob/524507edffbdb063e45a21059a2586a273c88095/nemo_rl/algorithms/loss/clipped_pg.py#L143"
    }
   ],
   "roll": [
@@ -1021,7 +1021,7 @@
     "setting": "importance_sampling",
     "path": "roll/pipeline/rlvr/rlvr_config.py",
     "line": 141,
-    "url": "https://github.com/alibaba/ROLL/blob/601c24422668167398de317ab48019e50faaf6ec/roll/pipeline/rlvr/rlvr_config.py#L141"
+    "url": "https://github.com/alibaba/ROLL/blob/cbc9af8463e99c2f0df5171229b8c465efcdb5d5/roll/pipeline/rlvr/rlvr_config.py#L141"
    }
   ],
   "slime": [
@@ -1031,7 +1031,7 @@
     "setting": "gspo",
     "path": "slime/utils/arguments.py",
     "line": 1068,
-    "url": "https://github.com/THUDM/slime/blob/e3b669fd1919b12e9c30749cbb11becfd6a271ce/slime/utils/arguments.py#L1068"
+    "url": "https://github.com/THUDM/slime/blob/8ec3d9edd9d19ac08e989770dad502f9e3d4db89/slime/utils/arguments.py#L1068"
    }
   ],
   "areal": [
@@ -1040,8 +1040,8 @@
     "tier": "option",
     "setting": "importance_sampling_level",
     "path": "areal/api/cli_args.py",
-    "line": 2216,
-    "url": "https://github.com/inclusionAI/AReaL/blob/7d685f5c87abbadf5ade6df44ad2a2cb316f283c/areal/api/cli_args.py#L2216"
+    "line": 2325,
+    "url": "https://github.com/inclusionAI/AReaL/blob/703b8ceb2def44e1b35b8f4fd6e55c27c0aa12fc/areal/api/cli_args.py#L2325"
    },
    {
     "token": "gspo",
@@ -1049,7 +1049,7 @@
     "setting": null,
     "path": "examples/math/gsm8k_gspo.yaml",
     "line": null,
-    "url": "https://github.com/inclusionAI/AReaL/blob/7d685f5c87abbadf5ade6df44ad2a2cb316f283c/examples/math/gsm8k_gspo.yaml"
+    "url": "https://github.com/inclusionAI/AReaL/blob/703b8ceb2def44e1b35b8f4fd6e55c27c0aa12fc/examples/math/gsm8k_gspo.yaml"
    }
   ]
  },
@@ -1061,7 +1061,7 @@
     "setting": null,
     "path": "gvpo",
     "line": null,
-    "url": "https://github.com/verl-project/verl-recipe/tree/385df518835f5f68d33964cf06cba86646d18f74/gvpo"
+    "url": "https://github.com/verl-project/verl-recipe/tree/d0c3723980b98543b00d0e9feb4c0379dbcf808e/gvpo"
    }
   ]
  },
@@ -1073,7 +1073,7 @@
     "setting": "top_entropy_quantile",
     "path": "trl/trainer/grpo_config.py",
     "line": 889,
-    "url": "https://github.com/huggingface/trl/blob/a66875527e6082e1cfc3701279484eed19c56177/trl/trainer/grpo_config.py#L889"
+    "url": "https://github.com/huggingface/trl/blob/ddadb307b55c8b358d12a8c9d6034bb278f4f705/trl/trainer/grpo_config.py#L889"
    }
   ]
  },
@@ -1084,8 +1084,8 @@
     "tier": "option",
     "setting": "delta",
     "path": "trl/trainer/grpo_config.py",
-    "line": 720,
-    "url": "https://github.com/huggingface/trl/blob/a66875527e6082e1cfc3701279484eed19c56177/trl/trainer/grpo_config.py#L720"
+    "line": 723,
+    "url": "https://github.com/huggingface/trl/blob/ddadb307b55c8b358d12a8c9d6034bb278f4f705/trl/trainer/grpo_config.py#L723"
    }
   ]
  },
@@ -1097,7 +1097,7 @@
     "setting": null,
     "path": "nemo_rl/algorithms/loss/loss_functions.py",
     "line": 907,
-    "url": "https://github.com/NVIDIA-NeMo/RL/blob/02eb4d9335f596a105557e9b7547965ada6f8213/nemo_rl/algorithms/loss/loss_functions.py#L907"
+    "url": "https://github.com/NVIDIA-NeMo/RL/blob/524507edffbdb063e45a21059a2586a273c88095/nemo_rl/algorithms/loss/loss_functions.py#L907"
    }
   ]
  },
@@ -1108,8 +1108,8 @@
     "tier": "option",
     "setting": "low_var_kl",
     "path": "verl/trainer/config/algorithm.py",
-    "line": 711,
-    "url": "https://github.com/volcengine/verl/blob/d831e7e4ea88360649aee4d8aa29da8ec5b5cfa8/verl/trainer/config/algorithm.py#L711"
+    "line": 76,
+    "url": "https://github.com/volcengine/verl/blob/b75dd5f03e3292ea4c719f63aa7dc0146ab34a37/verl/trainer/config/algorithm.py#L76"
    }
   ]
  },
@@ -1120,8 +1120,8 @@
     "tier": "option",
     "setting": "binary_kl",
     "path": "areal/api/cli_args.py",
-    "line": 1828,
-    "url": "https://github.com/inclusionAI/AReaL/blob/7d685f5c87abbadf5ade6df44ad2a2cb316f283c/areal/api/cli_args.py#L1828"
+    "line": 1837,
+    "url": "https://github.com/inclusionAI/AReaL/blob/703b8ceb2def44e1b35b8f4fd6e55c27c0aa12fc/areal/api/cli_args.py#L1837"
    },
    {
     "token": "kpop",
@@ -1129,7 +1129,7 @@
     "setting": null,
     "path": "examples/math/gsm8k_kpop.yaml",
     "line": null,
-    "url": "https://github.com/inclusionAI/AReaL/blob/7d685f5c87abbadf5ade6df44ad2a2cb316f283c/examples/math/gsm8k_kpop.yaml"
+    "url": "https://github.com/inclusionAI/AReaL/blob/703b8ceb2def44e1b35b8f4fd6e55c27c0aa12fc/examples/math/gsm8k_kpop.yaml"
    }
   ]
  },
@@ -1141,7 +1141,7 @@
     "setting": null,
     "path": "examples/math/gsm8k_liteppo.yaml",
     "line": null,
-    "url": "https://github.com/inclusionAI/AReaL/blob/7d685f5c87abbadf5ade6df44ad2a2cb316f283c/examples/math/gsm8k_liteppo.yaml"
+    "url": "https://github.com/inclusionAI/AReaL/blob/703b8ceb2def44e1b35b8f4fd6e55c27c0aa12fc/examples/math/gsm8k_liteppo.yaml"
    }
   ]
  },
@@ -1152,8 +1152,8 @@
     "tier": "core",
     "setting": "luspo",
     "path": "trl/trainer/grpo_trainer.py",
-    "line": 986,
-    "url": "https://github.com/huggingface/trl/blob/a66875527e6082e1cfc3701279484eed19c56177/trl/trainer/grpo_trainer.py#L986"
+    "line": 1005,
+    "url": "https://github.com/huggingface/trl/blob/ddadb307b55c8b358d12a8c9d6034bb278f4f705/trl/trainer/grpo_trainer.py#L1005"
    }
   ]
  },
@@ -1164,8 +1164,8 @@
     "tier": "option",
     "setting": "m2_threshold",
     "path": "areal/api/cli_args.py",
-    "line": 2046,
-    "url": "https://github.com/inclusionAI/AReaL/blob/7d685f5c87abbadf5ade6df44ad2a2cb316f283c/areal/api/cli_args.py#L2046"
+    "line": 2148,
+    "url": "https://github.com/inclusionAI/AReaL/blob/703b8ceb2def44e1b35b8f4fd6e55c27c0aa12fc/areal/api/cli_args.py#L2148"
    },
    {
     "token": "m2po",
@@ -1173,7 +1173,7 @@
     "setting": null,
     "path": "examples/math/gsm8k_m2po.yaml",
     "line": null,
-    "url": "https://github.com/inclusionAI/AReaL/blob/7d685f5c87abbadf5ade6df44ad2a2cb316f283c/examples/math/gsm8k_m2po.yaml"
+    "url": "https://github.com/inclusionAI/AReaL/blob/703b8ceb2def44e1b35b8f4fd6e55c27c0aa12fc/examples/math/gsm8k_m2po.yaml"
    }
   ]
  },
@@ -1183,9 +1183,9 @@
     "token": "rollout_rs",
     "tier": "option",
     "setting": "rollout_rs",
-    "path": "verl/trainer/config/algorithm.py",
-    "line": 198,
-    "url": "https://github.com/volcengine/verl/blob/d831e7e4ea88360649aee4d8aa29da8ec5b5cfa8/verl/trainer/config/algorithm.py#L198"
+    "path": "verl/trainer/ppo/core_algos.py",
+    "line": 2476,
+    "url": "https://github.com/volcengine/verl/blob/b75dd5f03e3292ea4c719f63aa7dc0146ab34a37/verl/trainer/ppo/core_algos.py#L2476"
    }
   ],
   "trl": [
@@ -1194,8 +1194,8 @@
     "tier": "option",
     "setting": "vllm_importance_sampling_mode",
     "path": "trl/trainer/grpo_config.py",
-    "line": 970,
-    "url": "https://github.com/huggingface/trl/blob/a66875527e6082e1cfc3701279484eed19c56177/trl/trainer/grpo_config.py#L970"
+    "line": 976,
+    "url": "https://github.com/huggingface/trl/blob/ddadb307b55c8b358d12a8c9d6034bb278f4f705/trl/trainer/grpo_config.py#L976"
    }
   ],
   "openrlhf": [
@@ -1214,8 +1214,8 @@
     "tier": "option",
     "setting": "seq_logprob_error_threshold",
     "path": "nemo_rl/algorithms/grpo.py",
-    "line": 469,
-    "url": "https://github.com/NVIDIA-NeMo/RL/blob/02eb4d9335f596a105557e9b7547965ada6f8213/nemo_rl/algorithms/grpo.py#L469"
+    "line": 479,
+    "url": "https://github.com/NVIDIA-NeMo/RL/blob/524507edffbdb063e45a21059a2586a273c88095/nemo_rl/algorithms/grpo.py#L479"
    },
    {
     "token": "seq_mask_tis",
@@ -1223,7 +1223,7 @@
     "setting": "seq-mask-tis",
     "path": "nemo_rl/algorithms/loss/loss_functions.py",
     "line": 219,
-    "url": "https://github.com/NVIDIA-NeMo/RL/blob/02eb4d9335f596a105557e9b7547965ada6f8213/nemo_rl/algorithms/loss/loss_functions.py#L219"
+    "url": "https://github.com/NVIDIA-NeMo/RL/blob/524507edffbdb063e45a21059a2586a273c88095/nemo_rl/algorithms/loss/loss_functions.py#L219"
    }
   ],
   "roll": [
@@ -1233,7 +1233,7 @@
     "setting": null,
     "path": "roll/configs/base_config.py",
     "line": 495,
-    "url": "https://github.com/alibaba/ROLL/blob/601c24422668167398de317ab48019e50faaf6ec/roll/configs/base_config.py#L495"
+    "url": "https://github.com/alibaba/ROLL/blob/cbc9af8463e99c2f0df5171229b8c465efcdb5d5/roll/configs/base_config.py#L495"
    }
   ],
   "areal": [
@@ -1242,8 +1242,8 @@
     "tier": "option",
     "setting": null,
     "path": "areal/api/cli_args.py",
-    "line": 1764,
-    "url": "https://github.com/inclusionAI/AReaL/blob/7d685f5c87abbadf5ade6df44ad2a2cb316f283c/areal/api/cli_args.py#L1764"
+    "line": 1773,
+    "url": "https://github.com/inclusionAI/AReaL/blob/703b8ceb2def44e1b35b8f4fd6e55c27c0aa12fc/areal/api/cli_args.py#L1773"
    },
    {
     "token": "icepop",
@@ -1251,7 +1251,7 @@
     "setting": null,
     "path": "examples/math/gsm8k_icepop.yaml",
     "line": null,
-    "url": "https://github.com/inclusionAI/AReaL/blob/7d685f5c87abbadf5ade6df44ad2a2cb316f283c/examples/math/gsm8k_icepop.yaml"
+    "url": "https://github.com/inclusionAI/AReaL/blob/703b8ceb2def44e1b35b8f4fd6e55c27c0aa12fc/examples/math/gsm8k_icepop.yaml"
    }
   ]
  },
@@ -1262,8 +1262,8 @@
     "tier": "option",
     "setting": "use_importance_sampling_correction",
     "path": "nemo_rl/algorithms/advantage_estimator.py",
-    "line": 753,
-    "url": "https://github.com/NVIDIA-NeMo/RL/blob/02eb4d9335f596a105557e9b7547965ada6f8213/nemo_rl/algorithms/advantage_estimator.py#L753"
+    "line": 788,
+    "url": "https://github.com/NVIDIA-NeMo/RL/blob/524507edffbdb063e45a21059a2586a273c88095/nemo_rl/algorithms/advantage_estimator.py#L788"
    }
   ]
  },
@@ -1275,7 +1275,7 @@
     "setting": "opo",
     "path": "verl/trainer/ppo/core_algos.py",
     "line": 103,
-    "url": "https://github.com/volcengine/verl/blob/d831e7e4ea88360649aee4d8aa29da8ec5b5cfa8/verl/trainer/ppo/core_algos.py#L103"
+    "url": "https://github.com/volcengine/verl/blob/b75dd5f03e3292ea4c719f63aa7dc0146ab34a37/verl/trainer/ppo/core_algos.py#L103"
    }
   ]
  },
@@ -1286,8 +1286,8 @@
     "tier": "option",
     "setting": "off_policy_mask_threshold",
     "path": "trl/trainer/grpo_config.py",
-    "line": 999,
-    "url": "https://github.com/huggingface/trl/blob/a66875527e6082e1cfc3701279484eed19c56177/trl/trainer/grpo_config.py#L999"
+    "line": 1003,
+    "url": "https://github.com/huggingface/trl/blob/ddadb307b55c8b358d12a8c9d6034bb278f4f705/trl/trainer/grpo_config.py#L1003"
    }
   ],
   "slime": [
@@ -1297,7 +1297,7 @@
     "setting": "--use-opsm",
     "path": "slime/utils/arguments.py",
     "line": 1236,
-    "url": "https://github.com/THUDM/slime/blob/e3b669fd1919b12e9c30749cbb11becfd6a271ce/slime/utils/arguments.py#L1236"
+    "url": "https://github.com/THUDM/slime/blob/8ec3d9edd9d19ac08e989770dad502f9e3d4db89/slime/utils/arguments.py#L1236"
    }
   ]
  },
@@ -1309,7 +1309,7 @@
     "setting": "optimal_token_baseline",
     "path": "verl/trainer/ppo/core_algos.py",
     "line": 108,
-    "url": "https://github.com/volcengine/verl/blob/d831e7e4ea88360649aee4d8aa29da8ec5b5cfa8/verl/trainer/ppo/core_algos.py#L108"
+    "url": "https://github.com/volcengine/verl/blob/b75dd5f03e3292ea4c719f63aa7dc0146ab34a37/verl/trainer/ppo/core_algos.py#L108"
    },
    {
     "token": "tir_optimal_token_baseline",
@@ -1317,7 +1317,7 @@
     "setting": "tir_optimal_token_baseline",
     "path": "verl/trainer/ppo/core_algos.py",
     "line": 109,
-    "url": "https://github.com/volcengine/verl/blob/d831e7e4ea88360649aee4d8aa29da8ec5b5cfa8/verl/trainer/ppo/core_algos.py#L109"
+    "url": "https://github.com/volcengine/verl/blob/b75dd5f03e3292ea4c719f63aa7dc0146ab34a37/verl/trainer/ppo/core_algos.py#L109"
    }
   ]
  },
@@ -1329,7 +1329,7 @@
     "setting": "grpo_passk",
     "path": "verl/trainer/ppo/core_algos.py",
     "line": 104,
-    "url": "https://github.com/volcengine/verl/blob/d831e7e4ea88360649aee4d8aa29da8ec5b5cfa8/verl/trainer/ppo/core_algos.py#L104"
+    "url": "https://github.com/volcengine/verl/blob/b75dd5f03e3292ea4c719f63aa7dc0146ab34a37/verl/trainer/ppo/core_algos.py#L104"
    }
   ]
  },
@@ -1341,7 +1341,7 @@
     "setting": "gae",
     "path": "verl/trainer/ppo/core_algos.py",
     "line": 97,
-    "url": "https://github.com/volcengine/verl/blob/d831e7e4ea88360649aee4d8aa29da8ec5b5cfa8/verl/trainer/ppo/core_algos.py#L97"
+    "url": "https://github.com/volcengine/verl/blob/b75dd5f03e3292ea4c719f63aa7dc0146ab34a37/verl/trainer/ppo/core_algos.py#L97"
    },
    {
     "token": "vanilla",
@@ -1349,15 +1349,15 @@
     "setting": "vanilla",
     "path": "verl/trainer/ppo/core_algos.py",
     "line": 1285,
-    "url": "https://github.com/volcengine/verl/blob/d831e7e4ea88360649aee4d8aa29da8ec5b5cfa8/verl/trainer/ppo/core_algos.py#L1285"
+    "url": "https://github.com/volcengine/verl/blob/b75dd5f03e3292ea4c719f63aa7dc0146ab34a37/verl/trainer/ppo/core_algos.py#L1285"
    },
    {
     "token": "adv_estimator=gae",
     "tier": "default",
     "setting": "adv_estimator=gae",
     "path": "verl/trainer/config/ppo_trainer.yaml",
-    "line": 78,
-    "url": "https://github.com/volcengine/verl/blob/d831e7e4ea88360649aee4d8aa29da8ec5b5cfa8/verl/trainer/config/ppo_trainer.yaml#L78"
+    "line": 117,
+    "url": "https://github.com/volcengine/verl/blob/b75dd5f03e3292ea4c719f63aa7dc0146ab34a37/verl/trainer/config/ppo_trainer.yaml#L117"
    }
   ],
   "openrlhf": [
@@ -1384,8 +1384,8 @@
     "tier": "core",
     "setting": null,
     "path": "nemo_rl/algorithms/advantage_estimator.py",
-    "line": 439,
-    "url": "https://github.com/NVIDIA-NeMo/RL/blob/02eb4d9335f596a105557e9b7547965ada6f8213/nemo_rl/algorithms/advantage_estimator.py#L439"
+    "line": 474,
+    "url": "https://github.com/NVIDIA-NeMo/RL/blob/524507edffbdb063e45a21059a2586a273c88095/nemo_rl/algorithms/advantage_estimator.py#L474"
    }
   ],
   "roll": [
@@ -1395,7 +1395,7 @@
     "setting": "gae",
     "path": "roll/configs/base_config.py",
     "line": 599,
-    "url": "https://github.com/alibaba/ROLL/blob/601c24422668167398de317ab48019e50faaf6ec/roll/configs/base_config.py#L599"
+    "url": "https://github.com/alibaba/ROLL/blob/cbc9af8463e99c2f0df5171229b8c465efcdb5d5/roll/configs/base_config.py#L599"
    },
    {
     "token": "ppo",
@@ -1403,7 +1403,7 @@
     "setting": "ppo",
     "path": "roll/pipeline/agentic/agentic_actor_pg_worker.py",
     "line": 87,
-    "url": "https://github.com/alibaba/ROLL/blob/601c24422668167398de317ab48019e50faaf6ec/roll/pipeline/agentic/agentic_actor_pg_worker.py#L87"
+    "url": "https://github.com/alibaba/ROLL/blob/cbc9af8463e99c2f0df5171229b8c465efcdb5d5/roll/pipeline/agentic/agentic_actor_pg_worker.py#L87"
    },
    {
     "token": "vanilla",
@@ -1411,7 +1411,7 @@
     "setting": "vanilla",
     "path": "roll/pipeline/agentic/agentic_actor_pg_worker.py",
     "line": 66,
-    "url": "https://github.com/alibaba/ROLL/blob/601c24422668167398de317ab48019e50faaf6ec/roll/pipeline/agentic/agentic_actor_pg_worker.py#L66"
+    "url": "https://github.com/alibaba/ROLL/blob/cbc9af8463e99c2f0df5171229b8c465efcdb5d5/roll/pipeline/agentic/agentic_actor_pg_worker.py#L66"
    },
    {
     "token": "adv_estimator=gae",
@@ -1419,7 +1419,7 @@
     "setting": "adv_estimator=gae",
     "path": "roll/configs/base_config.py",
     "line": 598,
-    "url": "https://github.com/alibaba/ROLL/blob/601c24422668167398de317ab48019e50faaf6ec/roll/configs/base_config.py#L598"
+    "url": "https://github.com/alibaba/ROLL/blob/cbc9af8463e99c2f0df5171229b8c465efcdb5d5/roll/configs/base_config.py#L598"
    }
   ],
   "slime": [
@@ -1429,7 +1429,7 @@
     "setting": "ppo",
     "path": "slime/utils/arguments.py",
     "line": 1072,
-    "url": "https://github.com/THUDM/slime/blob/e3b669fd1919b12e9c30749cbb11becfd6a271ce/slime/utils/arguments.py#L1072"
+    "url": "https://github.com/THUDM/slime/blob/8ec3d9edd9d19ac08e989770dad502f9e3d4db89/slime/utils/arguments.py#L1072"
    }
   ],
   "areal": [
@@ -1439,7 +1439,7 @@
     "setting": null,
     "path": "examples/math/gsm8k_ppo.yaml",
     "line": null,
-    "url": "https://github.com/inclusionAI/AReaL/blob/7d685f5c87abbadf5ade6df44ad2a2cb316f283c/examples/math/gsm8k_ppo.yaml"
+    "url": "https://github.com/inclusionAI/AReaL/blob/703b8ceb2def44e1b35b8f4fd6e55c27c0aa12fc/examples/math/gsm8k_ppo.yaml"
    },
    {
     "token": "ppo_megatron",
@@ -1447,7 +1447,7 @@
     "setting": null,
     "path": "examples/math/gsm8k_ppo_megatron.yaml",
     "line": null,
-    "url": "https://github.com/inclusionAI/AReaL/blob/7d685f5c87abbadf5ade6df44ad2a2cb316f283c/examples/math/gsm8k_ppo_megatron.yaml"
+    "url": "https://github.com/inclusionAI/AReaL/blob/703b8ceb2def44e1b35b8f4fd6e55c27c0aa12fc/examples/math/gsm8k_ppo_megatron.yaml"
    }
   ]
  },
@@ -1459,7 +1459,7 @@
     "setting": null,
     "path": "prime",
     "line": null,
-    "url": "https://github.com/verl-project/verl-recipe/tree/385df518835f5f68d33964cf06cba86646d18f74/prime"
+    "url": "https://github.com/verl-project/verl-recipe/tree/d0c3723980b98543b00d0e9feb4c0379dbcf808e/prime"
    }
   ]
  },
@@ -1471,7 +1471,7 @@
     "setting": "enable_rollout_routing_replay",
     "path": "verl/workers/config/rollout.py",
     "line": 344,
-    "url": "https://github.com/volcengine/verl/blob/d831e7e4ea88360649aee4d8aa29da8ec5b5cfa8/verl/workers/config/rollout.py#L344"
+    "url": "https://github.com/volcengine/verl/blob/b75dd5f03e3292ea4c719f63aa7dc0146ab34a37/verl/workers/config/rollout.py#L344"
    }
   ],
   "nemo-rl": [
@@ -1481,7 +1481,7 @@
     "setting": "policy.router_replay.enabled",
     "path": "nemo_rl/models/megatron/router_replay.py",
     "line": 41,
-    "url": "https://github.com/NVIDIA-NeMo/RL/blob/02eb4d9335f596a105557e9b7547965ada6f8213/nemo_rl/models/megatron/router_replay.py#L41"
+    "url": "https://github.com/NVIDIA-NeMo/RL/blob/524507edffbdb063e45a21059a2586a273c88095/nemo_rl/models/megatron/router_replay.py#L41"
    }
   ],
   "roll": [
@@ -1491,7 +1491,7 @@
     "setting": "router_replay.mode",
     "path": "roll/configs/worker_config.py",
     "line": 248,
-    "url": "https://github.com/alibaba/ROLL/blob/601c24422668167398de317ab48019e50faaf6ec/roll/configs/worker_config.py#L248"
+    "url": "https://github.com/alibaba/ROLL/blob/cbc9af8463e99c2f0df5171229b8c465efcdb5d5/roll/configs/worker_config.py#L248"
    }
   ],
   "slime": [
@@ -1501,7 +1501,7 @@
     "setting": "--use-rollout-routing-replay",
     "path": "slime/utils/arguments.py",
     "line": 1224,
-    "url": "https://github.com/THUDM/slime/blob/e3b669fd1919b12e9c30749cbb11becfd6a271ce/slime/utils/arguments.py#L1224"
+    "url": "https://github.com/THUDM/slime/blob/8ec3d9edd9d19ac08e989770dad502f9e3d4db89/slime/utils/arguments.py#L1224"
    }
   ],
   "areal": [
@@ -1510,8 +1510,8 @@
     "tier": "option",
     "setting": "enable_router_replay",
     "path": "areal/api/cli_args.py",
-    "line": 1097,
-    "url": "https://github.com/inclusionAI/AReaL/blob/7d685f5c87abbadf5ade6df44ad2a2cb316f283c/areal/api/cli_args.py#L1097"
+    "line": 1106,
+    "url": "https://github.com/inclusionAI/AReaL/blob/703b8ceb2def44e1b35b8f4fd6e55c27c0aa12fc/areal/api/cli_args.py#L1106"
    }
   ]
  },
@@ -1523,7 +1523,7 @@
     "setting": "reinforce_plus_plus",
     "path": "verl/trainer/ppo/core_algos.py",
     "line": 99,
-    "url": "https://github.com/volcengine/verl/blob/d831e7e4ea88360649aee4d8aa29da8ec5b5cfa8/verl/trainer/ppo/core_algos.py#L99"
+    "url": "https://github.com/volcengine/verl/blob/b75dd5f03e3292ea4c719f63aa7dc0146ab34a37/verl/trainer/ppo/core_algos.py#L99"
    },
    {
     "token": "reinforce_plus_plus_baseline",
@@ -1531,7 +1531,7 @@
     "setting": "reinforce_plus_plus_baseline",
     "path": "verl/trainer/ppo/core_algos.py",
     "line": 100,
-    "url": "https://github.com/volcengine/verl/blob/d831e7e4ea88360649aee4d8aa29da8ec5b5cfa8/verl/trainer/ppo/core_algos.py#L100"
+    "url": "https://github.com/volcengine/verl/blob/b75dd5f03e3292ea4c719f63aa7dc0146ab34a37/verl/trainer/ppo/core_algos.py#L100"
    }
   ],
   "openrlhf": [
@@ -1558,8 +1558,8 @@
     "tier": "core",
     "setting": "reinforce_plus_plus",
     "path": "nemo_rl/algorithms/advantage_estimator.py",
-    "line": 63,
-    "url": "https://github.com/NVIDIA-NeMo/RL/blob/02eb4d9335f596a105557e9b7547965ada6f8213/nemo_rl/algorithms/advantage_estimator.py#L63"
+    "line": 64,
+    "url": "https://github.com/NVIDIA-NeMo/RL/blob/524507edffbdb063e45a21059a2586a273c88095/nemo_rl/algorithms/advantage_estimator.py#L64"
    }
   ],
   "slime": [
@@ -1569,7 +1569,7 @@
     "setting": "reinforce_plus_plus",
     "path": "slime/utils/arguments.py",
     "line": 1070,
-    "url": "https://github.com/THUDM/slime/blob/e3b669fd1919b12e9c30749cbb11becfd6a271ce/slime/utils/arguments.py#L1070"
+    "url": "https://github.com/THUDM/slime/blob/8ec3d9edd9d19ac08e989770dad502f9e3d4db89/slime/utils/arguments.py#L1070"
    },
    {
     "token": "reinforce_plus_plus_baseline",
@@ -1577,7 +1577,7 @@
     "setting": "reinforce_plus_plus_baseline",
     "path": "slime/utils/arguments.py",
     "line": 1071,
-    "url": "https://github.com/THUDM/slime/blob/e3b669fd1919b12e9c30749cbb11becfd6a271ce/slime/utils/arguments.py#L1071"
+    "url": "https://github.com/THUDM/slime/blob/8ec3d9edd9d19ac08e989770dad502f9e3d4db89/slime/utils/arguments.py#L1071"
    }
   ],
   "areal": [
@@ -1587,7 +1587,7 @@
     "setting": null,
     "path": "examples/math/gsm8k_reinforce_baseline.yaml",
     "line": null,
-    "url": "https://github.com/inclusionAI/AReaL/blob/7d685f5c87abbadf5ade6df44ad2a2cb316f283c/examples/math/gsm8k_reinforce_baseline.yaml"
+    "url": "https://github.com/inclusionAI/AReaL/blob/703b8ceb2def44e1b35b8f4fd6e55c27c0aa12fc/examples/math/gsm8k_reinforce_baseline.yaml"
    }
   ]
  },
@@ -1599,7 +1599,7 @@
     "setting": "remax",
     "path": "verl/trainer/ppo/core_algos.py",
     "line": 101,
-    "url": "https://github.com/volcengine/verl/blob/d831e7e4ea88360649aee4d8aa29da8ec5b5cfa8/verl/trainer/ppo/core_algos.py#L101"
+    "url": "https://github.com/volcengine/verl/blob/b75dd5f03e3292ea4c719f63aa7dc0146ab34a37/verl/trainer/ppo/core_algos.py#L101"
    }
   ]
  },
@@ -1611,7 +1611,7 @@
     "setting": null,
     "path": "rep_exp",
     "line": null,
-    "url": "https://github.com/verl-project/verl-recipe/tree/385df518835f5f68d33964cf06cba86646d18f74/rep_exp"
+    "url": "https://github.com/verl-project/verl-recipe/tree/d0c3723980b98543b00d0e9feb4c0379dbcf808e/rep_exp"
    }
   ]
  },
@@ -1623,7 +1623,7 @@
     "setting": "rloo",
     "path": "verl/trainer/ppo/core_algos.py",
     "line": 102,
-    "url": "https://github.com/volcengine/verl/blob/d831e7e4ea88360649aee4d8aa29da8ec5b5cfa8/verl/trainer/ppo/core_algos.py#L102"
+    "url": "https://github.com/volcengine/verl/blob/b75dd5f03e3292ea4c719f63aa7dc0146ab34a37/verl/trainer/ppo/core_algos.py#L102"
    },
    {
     "token": "rloo_vectorized",
@@ -1631,7 +1631,7 @@
     "setting": "rloo_vectorized",
     "path": "verl/trainer/ppo/core_algos.py",
     "line": 106,
-    "url": "https://github.com/volcengine/verl/blob/d831e7e4ea88360649aee4d8aa29da8ec5b5cfa8/verl/trainer/ppo/core_algos.py#L106"
+    "url": "https://github.com/volcengine/verl/blob/b75dd5f03e3292ea4c719f63aa7dc0146ab34a37/verl/trainer/ppo/core_algos.py#L106"
    }
   ],
   "trl": [
@@ -1641,7 +1641,7 @@
     "setting": null,
     "path": "trl/trainer/rloo_trainer.py",
     "line": null,
-    "url": "https://github.com/huggingface/trl/blob/a66875527e6082e1cfc3701279484eed19c56177/trl/trainer/rloo_trainer.py"
+    "url": "https://github.com/huggingface/trl/blob/ddadb307b55c8b358d12a8c9d6034bb278f4f705/trl/trainer/rloo_trainer.py"
    }
   ],
   "openrlhf": [
@@ -1660,8 +1660,8 @@
     "tier": "option",
     "setting": "use_leave_one_out_baseline",
     "path": "nemo_rl/algorithms/advantage_estimator.py",
-    "line": 66,
-    "url": "https://github.com/NVIDIA-NeMo/RL/blob/02eb4d9335f596a105557e9b7547965ada6f8213/nemo_rl/algorithms/advantage_estimator.py#L66"
+    "line": 69,
+    "url": "https://github.com/NVIDIA-NeMo/RL/blob/524507edffbdb063e45a21059a2586a273c88095/nemo_rl/algorithms/advantage_estimator.py#L69"
    }
   ],
   "areal": [
@@ -1671,7 +1671,7 @@
     "setting": null,
     "path": "examples/math/gsm8k_rloo.yaml",
     "line": null,
-    "url": "https://github.com/inclusionAI/AReaL/blob/7d685f5c87abbadf5ade6df44ad2a2cb316f283c/examples/math/gsm8k_rloo.yaml"
+    "url": "https://github.com/inclusionAI/AReaL/blob/703b8ceb2def44e1b35b8f4fd6e55c27c0aa12fc/examples/math/gsm8k_rloo.yaml"
    }
   ]
  },
@@ -1683,7 +1683,7 @@
     "setting": "--use-routing-replay",
     "path": "slime/utils/arguments.py",
     "line": 1218,
-    "url": "https://github.com/THUDM/slime/blob/e3b669fd1919b12e9c30749cbb11becfd6a271ce/slime/utils/arguments.py#L1218"
+    "url": "https://github.com/THUDM/slime/blob/8ec3d9edd9d19ac08e989770dad502f9e3d4db89/slime/utils/arguments.py#L1218"
    }
   ]
  },
@@ -1695,7 +1695,7 @@
     "setting": "sao",
     "path": "roll/pipeline/agentic/agentic_actor_pg_worker.py",
     "line": 68,
-    "url": "https://github.com/alibaba/ROLL/blob/601c24422668167398de317ab48019e50faaf6ec/roll/pipeline/agentic/agentic_actor_pg_worker.py#L68"
+    "url": "https://github.com/alibaba/ROLL/blob/cbc9af8463e99c2f0df5171229b8c465efcdb5d5/roll/pipeline/agentic/agentic_actor_pg_worker.py#L68"
    }
   ]
  },
@@ -1706,8 +1706,8 @@
     "tier": "core",
     "setting": "sapo",
     "path": "verl/trainer/ppo/core_algos.py",
-    "line": 1622,
-    "url": "https://github.com/volcengine/verl/blob/d831e7e4ea88360649aee4d8aa29da8ec5b5cfa8/verl/trainer/ppo/core_algos.py#L1622"
+    "line": 1628,
+    "url": "https://github.com/volcengine/verl/blob/b75dd5f03e3292ea4c719f63aa7dc0146ab34a37/verl/trainer/ppo/core_algos.py#L1628"
    }
   ],
   "trl": [
@@ -1716,8 +1716,8 @@
     "tier": "core",
     "setting": "sapo",
     "path": "trl/trainer/grpo_trainer.py",
-    "line": 3310,
-    "url": "https://github.com/huggingface/trl/blob/a66875527e6082e1cfc3701279484eed19c56177/trl/trainer/grpo_trainer.py#L3310"
+    "line": 3300,
+    "url": "https://github.com/huggingface/trl/blob/ddadb307b55c8b358d12a8c9d6034bb278f4f705/trl/trainer/grpo_trainer.py#L3300"
    }
   ],
   "areal": [
@@ -1726,8 +1726,8 @@
     "tier": "option",
     "setting": "use_sapo_loss",
     "path": "areal/api/cli_args.py",
-    "line": 2149,
-    "url": "https://github.com/inclusionAI/AReaL/blob/7d685f5c87abbadf5ade6df44ad2a2cb316f283c/areal/api/cli_args.py#L2149"
+    "line": 2251,
+    "url": "https://github.com/inclusionAI/AReaL/blob/703b8ceb2def44e1b35b8f4fd6e55c27c0aa12fc/areal/api/cli_args.py#L2251"
    },
    {
     "token": "sapo",
@@ -1735,7 +1735,7 @@
     "setting": null,
     "path": "examples/math/gsm8k_sapo.yaml",
     "line": null,
-    "url": "https://github.com/inclusionAI/AReaL/blob/7d685f5c87abbadf5ade6df44ad2a2cb316f283c/examples/math/gsm8k_sapo.yaml"
+    "url": "https://github.com/inclusionAI/AReaL/blob/703b8ceb2def44e1b35b8f4fd6e55c27c0aa12fc/examples/math/gsm8k_sapo.yaml"
    }
   ]
  },
@@ -1746,8 +1746,8 @@
     "tier": "option",
     "setting": "use_adaptive_entropy",
     "path": "trl/trainer/grpo_config.py",
-    "line": 909,
-    "url": "https://github.com/huggingface/trl/blob/a66875527e6082e1cfc3701279484eed19c56177/trl/trainer/grpo_config.py#L909"
+    "line": 910,
+    "url": "https://github.com/huggingface/trl/blob/ddadb307b55c8b358d12a8c9d6034bb278f4f705/trl/trainer/grpo_config.py#L910"
    }
   ]
  },
@@ -1759,7 +1759,7 @@
     "setting": null,
     "path": "spo",
     "line": null,
-    "url": "https://github.com/verl-project/verl-recipe/tree/385df518835f5f68d33964cf06cba86646d18f74/spo"
+    "url": "https://github.com/verl-project/verl-recipe/tree/d0c3723980b98543b00d0e9feb4c0379dbcf808e/spo"
    }
   ]
  },
@@ -1771,7 +1771,7 @@
     "setting": null,
     "path": "roll/pipeline/agentic/env_manager/traj_env_manager.py",
     "line": 31,
-    "url": "https://github.com/alibaba/ROLL/blob/601c24422668167398de317ab48019e50faaf6ec/roll/pipeline/agentic/env_manager/traj_env_manager.py#L31"
+    "url": "https://github.com/alibaba/ROLL/blob/cbc9af8463e99c2f0df5171229b8c465efcdb5d5/roll/pipeline/agentic/env_manager/traj_env_manager.py#L31"
    }
   ]
  },
@@ -1781,9 +1781,9 @@
     "token": "rollout_is",
     "tier": "option",
     "setting": "rollout_is_threshold",
-    "path": "verl/trainer/config/algorithm.py",
-    "line": 196,
-    "url": "https://github.com/volcengine/verl/blob/d831e7e4ea88360649aee4d8aa29da8ec5b5cfa8/verl/trainer/config/algorithm.py#L196"
+    "path": "verl/trainer/ppo/core_algos.py",
+    "line": 2475,
+    "url": "https://github.com/volcengine/verl/blob/b75dd5f03e3292ea4c719f63aa7dc0146ab34a37/verl/trainer/ppo/core_algos.py#L2475"
    }
   ],
   "trl": [
@@ -1792,16 +1792,16 @@
     "tier": "option",
     "setting": "vllm_importance_sampling_correction",
     "path": "trl/trainer/grpo_config.py",
-    "line": 952,
-    "url": "https://github.com/huggingface/trl/blob/a66875527e6082e1cfc3701279484eed19c56177/trl/trainer/grpo_config.py#L952"
+    "line": 960,
+    "url": "https://github.com/huggingface/trl/blob/ddadb307b55c8b358d12a8c9d6034bb278f4f705/trl/trainer/grpo_config.py#L960"
    },
    {
     "token": "vllm_importance_sampling_correction=True",
     "tier": "conditional_default",
     "setting": "vllm_importance_sampling_correction=True",
     "path": "trl/trainer/grpo_config.py",
-    "line": 952,
-    "url": "https://github.com/huggingface/trl/blob/a66875527e6082e1cfc3701279484eed19c56177/trl/trainer/grpo_config.py#L952"
+    "line": 960,
+    "url": "https://github.com/huggingface/trl/blob/ddadb307b55c8b358d12a8c9d6034bb278f4f705/trl/trainer/grpo_config.py#L960"
    }
   ],
   "openrlhf": [
@@ -1820,8 +1820,8 @@
     "tier": "option",
     "setting": "truncated_importance_sampling_ratio",
     "path": "nemo_rl/algorithms/advantage_estimator.py",
-    "line": 756,
-    "url": "https://github.com/NVIDIA-NeMo/RL/blob/02eb4d9335f596a105557e9b7547965ada6f8213/nemo_rl/algorithms/advantage_estimator.py#L756"
+    "line": 791,
+    "url": "https://github.com/NVIDIA-NeMo/RL/blob/524507edffbdb063e45a21059a2586a273c88095/nemo_rl/algorithms/advantage_estimator.py#L791"
    }
   ],
   "roll": [
@@ -1831,15 +1831,15 @@
     "setting": "tis",
     "path": "roll/pipeline/agentic/agentic_actor_pg_worker.py",
     "line": 90,
-    "url": "https://github.com/alibaba/ROLL/blob/601c24422668167398de317ab48019e50faaf6ec/roll/pipeline/agentic/agentic_actor_pg_worker.py#L90"
+    "url": "https://github.com/alibaba/ROLL/blob/cbc9af8463e99c2f0df5171229b8c465efcdb5d5/roll/pipeline/agentic/agentic_actor_pg_worker.py#L90"
    },
    {
     "token": "train_infer_correction",
     "tier": "option",
     "setting": "train_infer_correction",
     "path": "roll/configs/base_config.py",
-    "line": 632,
-    "url": "https://github.com/alibaba/ROLL/blob/601c24422668167398de317ab48019e50faaf6ec/roll/configs/base_config.py#L632"
+    "line": 635,
+    "url": "https://github.com/alibaba/ROLL/blob/cbc9af8463e99c2f0df5171229b8c465efcdb5d5/roll/configs/base_config.py#L635"
    }
   ],
   "slime": [
@@ -1849,7 +1849,7 @@
     "setting": "--use-tis",
     "path": "slime/utils/arguments.py",
     "line": 1184,
-    "url": "https://github.com/THUDM/slime/blob/e3b669fd1919b12e9c30749cbb11becfd6a271ce/slime/utils/arguments.py#L1184"
+    "url": "https://github.com/THUDM/slime/blob/8ec3d9edd9d19ac08e989770dad502f9e3d4db89/slime/utils/arguments.py#L1184"
    }
   ]
  },
@@ -1861,7 +1861,7 @@
     "setting": "topr",
     "path": "roll/pipeline/agentic/agentic_actor_pg_worker.py",
     "line": 93,
-    "url": "https://github.com/alibaba/ROLL/blob/601c24422668167398de317ab48019e50faaf6ec/roll/pipeline/agentic/agentic_actor_pg_worker.py#L93"
+    "url": "https://github.com/alibaba/ROLL/blob/cbc9af8463e99c2f0df5171229b8c465efcdb5d5/roll/pipeline/agentic/agentic_actor_pg_worker.py#L93"
    }
   ]
  },
@@ -1873,7 +1873,7 @@
     "setting": "seq_max_k",
     "path": "verl/trainer/ppo/rollout_corr_helper.py",
     "line": 86,
-    "url": "https://github.com/volcengine/verl/blob/d831e7e4ea88360649aee4d8aa29da8ec5b5cfa8/verl/trainer/ppo/rollout_corr_helper.py#L86"
+    "url": "https://github.com/volcengine/verl/blob/b75dd5f03e3292ea4c719f63aa7dc0146ab34a37/verl/trainer/ppo/rollout_corr_helper.py#L86"
    }
   ]
  },
@@ -1884,16 +1884,16 @@
     "tier": "option",
     "setting": "use_bias_correction_kl",
     "path": "trl/trainer/grpo_config.py",
-    "line": 1008,
-    "url": "https://github.com/huggingface/trl/blob/a66875527e6082e1cfc3701279484eed19c56177/trl/trainer/grpo_config.py#L1008"
+    "line": 1012,
+    "url": "https://github.com/huggingface/trl/blob/ddadb307b55c8b358d12a8c9d6034bb278f4f705/trl/trainer/grpo_config.py#L1012"
    },
    {
     "token": "use_bias_correction_kl=True",
     "tier": "conditional_default",
     "setting": "use_bias_correction_kl=True",
     "path": "trl/trainer/grpo_config.py",
-    "line": 1008,
-    "url": "https://github.com/huggingface/trl/blob/a66875527e6082e1cfc3701279484eed19c56177/trl/trainer/grpo_config.py#L1008"
+    "line": 1012,
+    "url": "https://github.com/huggingface/trl/blob/ddadb307b55c8b358d12a8c9d6034bb278f4f705/trl/trainer/grpo_config.py#L1012"
    }
   ]
  },
@@ -1904,16 +1904,16 @@
     "tier": "option",
     "setting": "gae_lambda_value",
     "path": "nemo_rl/algorithms/advantage_estimator.py",
-    "line": 88,
-    "url": "https://github.com/NVIDIA-NeMo/RL/blob/02eb4d9335f596a105557e9b7547965ada6f8213/nemo_rl/algorithms/advantage_estimator.py#L88"
+    "line": 110,
+    "url": "https://github.com/NVIDIA-NeMo/RL/blob/524507edffbdb063e45a21059a2586a273c88095/nemo_rl/algorithms/advantage_estimator.py#L110"
    },
    {
     "token": "length_adaptive_alpha",
     "tier": "option",
     "setting": "length_adaptive_alpha",
     "path": "nemo_rl/algorithms/advantage_estimator.py",
-    "line": 91,
-    "url": "https://github.com/NVIDIA-NeMo/RL/blob/02eb4d9335f596a105557e9b7547965ada6f8213/nemo_rl/algorithms/advantage_estimator.py#L91"
+    "line": 113,
+    "url": "https://github.com/NVIDIA-NeMo/RL/blob/524507edffbdb063e45a21059a2586a273c88095/nemo_rl/algorithms/advantage_estimator.py#L113"
    },
    {
     "token": "positive_example_nll_weight",
@@ -1921,7 +1921,7 @@
     "setting": "positive_example_nll_weight",
     "path": "nemo_rl/algorithms/loss/interfaces.py",
     "line": 113,
-    "url": "https://github.com/NVIDIA-NeMo/RL/blob/02eb4d9335f596a105557e9b7547965ada6f8213/nemo_rl/algorithms/loss/interfaces.py#L113"
+    "url": "https://github.com/NVIDIA-NeMo/RL/blob/524507edffbdb063e45a21059a2586a273c88095/nemo_rl/algorithms/loss/interfaces.py#L113"
    }
   ]
  },
@@ -1932,8 +1932,8 @@
     "tier": "core",
     "setting": "vespo",
     "path": "trl/trainer/grpo_trainer.py",
-    "line": 992,
-    "url": "https://github.com/huggingface/trl/blob/a66875527e6082e1cfc3701279484eed19c56177/trl/trainer/grpo_trainer.py#L992"
+    "line": 1011,
+    "url": "https://github.com/huggingface/trl/blob/ddadb307b55c8b358d12a8c9d6034bb278f4f705/trl/trainer/grpo_trainer.py#L1011"
    }
   ]
  }
