@@ -2,8 +2,8 @@
  "core_definition": "smallest set of commit authors covering half of the main-branch commits made before the landing",
  "core_sizes": {
   "verl": {
-   "core_authors": 41,
-   "all_authors": 785
+   "core_authors": 42,
+   "all_authors": 793
   },
   "trl": {
    "core_authors": 2,
@@ -15,11 +15,11 @@
   },
   "nemo-rl": {
    "core_authors": 12,
-   "all_authors": 200
+   "all_authors": 201
   },
   "roll": {
    "core_authors": 5,
-   "all_authors": 91
+   "all_authors": 92
   },
   "slime": {
    "core_authors": 2,
@@ -27,7 +27,7 @@
   },
   "areal": {
    "core_authors": 5,
-   "all_authors": 141
+   "all_authors": 144
   },
   "verl_recipe": {
    "core_authors": 14,
@@ -56,7 +56,7 @@
   },
   "trl": {
    "methods_ever": 24,
-   "methods_now": 21,
+   "methods_now": 20,
    "first_anywhere": 16,
    "median_lag": 35,
    "n_lags": 23,
@@ -70,7 +70,7 @@
     "option": 9,
     "default": 2,
     "core": 5,
-    "experimental": 3,
+    "experimental": 2,
     "conditional_default": 2
    },
    "removed": [
@@ -85,6 +85,12 @@
      "date": "2026-07-20",
      "subject": "Remove the experimental DPPO trainer (#6402)",
      "commit": "ef1b500088"
+    },
+    {
+     "method": "a2po",
+     "date": "2026-12-09",
+     "subject": "Remove the experimental A2PO trainer (#8714)",
+     "commit": "3e9d50b566"
     },
     {
      "method": "papo",
@@ -819,7 +825,7 @@
    "method": "a2po",
    "framework": "trl",
    "who": "other_named",
-   "n_frameworks_now": 1
+   "n_frameworks_now": 0
   },
   {
    "method": "liteppo",

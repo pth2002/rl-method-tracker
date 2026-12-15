@@ -1,8 +1,8 @@
 {
   "verl": {
     "url": "https://github.com/volcengine/verl",
-    "head_sha": "b75dd5f03e3292ea4c719f63aa7dc0146ab34a37",
-    "head_date": "2026-12-07",
+    "head_sha": "6e278ed7f19cb8098dec27729f75d6ba22aab7f7",
+    "head_date": "2026-12-14",
     "surfaces": {
       "adv_estimator": [
         "gae",
@@ -116,8 +116,8 @@
   },
   "trl": {
     "url": "https://github.com/huggingface/trl",
-    "head_sha": "ddadb307b55c8b358d12a8c9d6034bb278f4f705",
-    "head_date": "2026-12-07",
+    "head_sha": "a7eb9226d69424e43ad09fb1c642e0db8a52fe02",
+    "head_date": "2026-12-14",
     "surfaces": {
       "trainer": [
         "async_grpo",
@@ -156,7 +156,6 @@
         "vllm_importance_sampling_mode"
       ],
       "experimental": [
-        "a2po",
         "async_distillation",
         "async_grpo",
         "bema_for_ref_model",
@@ -221,8 +220,8 @@
   },
   "nemo-rl": {
     "url": "https://github.com/NVIDIA-NeMo/RL",
-    "head_sha": "524507edffbdb063e45a21059a2586a273c88095",
-    "head_date": "2026-12-07",
+    "head_sha": "ecdd593015841fa0d46656b0ccd1d17ba6abf48b",
+    "head_date": "2026-12-14",
     "surfaces": {
       "adv_estimator": [
         "gdpo",
@@ -262,8 +261,8 @@
   },
   "roll": {
     "url": "https://github.com/alibaba/ROLL",
-    "head_sha": "cbc9af8463e99c2f0df5171229b8c465efcdb5d5",
-    "head_date": "2026-12-03",
+    "head_sha": "344f0838734a18def8f60a27e4b965b63cca9afe",
+    "head_date": "2026-12-09",
     "surfaces": {
       "adv_estimator": [
         "agentic_reinforce",
@@ -342,8 +341,8 @@
   },
   "areal": {
     "url": "https://github.com/inclusionAI/AReaL",
-    "head_sha": "703b8ceb2def44e1b35b8f4fd6e55c27c0aa12fc",
-    "head_date": "2026-12-07",
+    "head_sha": "c799c740c3f03a3be537f034a8acca1d716bed62",
+    "head_date": "2026-12-14",
     "surfaces": {
       "options": [
         "binary_kl",

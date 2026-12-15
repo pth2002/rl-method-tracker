@@ -50,3 +50,4 @@
 {"arxiv": "2504.10637", "method": "Rao-Blackwellized KL", "framework": "verl", "type": "pr", "number": 8703, "proposer_says": null, "outcome": "open_no_reply", "reasons": [], "quote": null, "coder": "draft"}
 {"arxiv": "2605.22703", "method": "NSR", "framework": "verl", "type": "pr", "number": 9046, "proposer_says": null, "outcome": "open_no_reply", "reasons": [], "quote": null, "coder": "draft"}
 {"arxiv": "2504.09696", "method": "GRPO-LEAD", "framework": "trl", "type": "pr", "number": 8745, "proposer_says": null, "outcome": "open_no_reply", "reasons": [], "quote": null, "coder": "draft"}
+{"arxiv": "2603.11682", "method": "REPO-R", "framework": "verl", "type": "pr", "number": 9114, "proposer_says": null, "outcome": "open_no_reply", "reasons": [], "quote": null, "coder": "draft"}
