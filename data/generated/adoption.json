@@ -4203,5 +4203,49 @@
         "default_since": null
       }
     }
+  },
+  {
+    "id": "triage",
+    "name": "TRIAGE",
+    "family": "offpolicy",
+    "symptoms": [
+      "train_infer_mismatch"
+    ],
+    "source_status": "ok",
+    "arxiv": "2610.07043",
+    "source_title": "TRIAGE: Direction-Aware Mismatch Stabilization of Native NVFP4 Reinforcement Learning",
+    "source_date": "2026-10-05",
+    "review": false,
+    "frameworks_ever": [
+      "verl"
+    ],
+    "n_frameworks_ever": 1,
+    "frameworks_at_head": {
+      "verl": "core"
+    },
+    "n_frameworks_at_head": 1,
+    "n_default_at_head": 0,
+    "n_conditional_default_at_head": 0,
+    "first_adoption_date": "2026-12-17",
+    "first_lag_days": 73,
+    "first_lag_is_upper_bound": false,
+    "n_self_contributed": 1,
+    "per_framework": {
+      "verl": {
+        "first_date": "2026-12-17",
+        "left_censored": false,
+        "censor_reason": null,
+        "tier_first": "core",
+        "token": "triage",
+        "commit": "fa48fb0949",
+        "pr": 9269,
+        "subject": "[algo, trainer, doc] feat: add TRIAGE policy loss for training–inference mismatch (#9269)",
+        "commit_author": "Zhang Shuai",
+        "commit_author_is_paper_author": "author",
+        "lag_days": 73,
+        "at_head": "core",
+        "default_since": null
+      }
+    }
   }
 ]

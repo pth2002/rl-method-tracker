@@ -35,6 +35,7 @@ verl:
     cispo: cispo
     bypass_mode: ~config
     rollout_correction: ~config
+    "triage": "triage"
   loss_agg_mode:
     token-mean: ~preexisting
     token-sum: ~config
