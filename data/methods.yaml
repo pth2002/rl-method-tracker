@@ -375,3 +375,11 @@
   family: sampling
   symptoms: [zero_gradient_groups]
   note: TRL-native; replaces zero-variance groups with stored high-reward groups.
+
+- id: triage
+  name: TRIAGE
+  source:
+    arxiv: '2610.07043'
+  family: offpolicy
+  symptoms:
+  - train_infer_mismatch

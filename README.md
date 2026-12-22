@@ -73,7 +73,7 @@ test whether a method helps.
 | [Response-length bias](https://pth2002.github.io/rl-method-tracker/#failure-length_bias) | 6 | [Dr. GRPO](https://pth2002.github.io/rl-method-tracker/#method-dr_grpo), [Token-level loss aggregation](https://pth2002.github.io/rl-method-tracker/#method-dapo_token_loss), [VAPO](https://pth2002.github.io/rl-method-tracker/#method-vapo) |
 | [Groups with no learning signal](https://pth2002.github.io/rl-method-tracker/#failure-zero_gradient_groups) | 2 | [Dynamic sampling](https://pth2002.github.io/rl-method-tracker/#method-dapo_dynamic_sampling), [SPO](https://pth2002.github.io/rl-method-tracker/#method-spo) |
 | [Truncation noise](https://pth2002.github.io/rl-method-tracker/#failure-truncation_noise) | 1 | [Overlong filtering and soft overlong penalty](https://pth2002.github.io/rl-method-tracker/#method-dapo_overlong) |
-| [Training-inference probability mismatch](https://pth2002.github.io/rl-method-tracker/#failure-train_infer_mismatch) | 8 | [Truncated importance sampling](https://pth2002.github.io/rl-method-tracker/#method-tis), [Masked / rejection importance sampling](https://pth2002.github.io/rl-method-tracker/#method-mis), [Rollout routing replay](https://pth2002.github.io/rl-method-tracker/#method-r3_rollout_routing_replay) |
+| [Training-inference probability mismatch](https://pth2002.github.io/rl-method-tracker/#failure-train_infer_mismatch) | 9 | [Truncated importance sampling](https://pth2002.github.io/rl-method-tracker/#method-tis), [Masked / rejection importance sampling](https://pth2002.github.io/rl-method-tracker/#method-mis), [Rollout routing replay](https://pth2002.github.io/rl-method-tracker/#method-r3_rollout_routing_replay) |
 | [MoE routing instability](https://pth2002.github.io/rl-method-tracker/#failure-moe_instability) | 3 | [GSPO](https://pth2002.github.io/rl-method-tracker/#method-gspo), [Rollout routing replay](https://pth2002.github.io/rl-method-tracker/#method-r3_rollout_routing_replay), [Routing replay across updates](https://pth2002.github.io/rl-method-tracker/#method-routing_replay) |
 | [Extreme importance ratios](https://pth2002.github.io/rl-method-tracker/#failure-ratio_outliers) | 7 | [GSPO](https://pth2002.github.io/rl-method-tracker/#method-gspo), [Dual-clip PPO](https://pth2002.github.io/rl-method-tracker/#method-dual_clip), [SAPO](https://pth2002.github.io/rl-method-tracker/#method-sapo) |
 | [Stale or off-policy data](https://pth2002.github.io/rl-method-tracker/#failure-stale_policy) | 7 | [Off-policy sequence masking](https://pth2002.github.io/rl-method-tracker/#method-opsm), [TOPR](https://pth2002.github.io/rl-method-tracker/#method-topr), [Decoupled PPO objective](https://pth2002.github.io/rl-method-tracker/#method-areal_decoupled) |
@@ -91,13 +91,13 @@ rewrites this list.
 <!-- landings:start -->
 | Date | Method | Framework | Change |
 |---|---|---|---|
+| 2026-12-17 | [TRIAGE](https://pth2002.github.io/rl-method-tracker/#method-triage) | verl | [PR #9269](https://github.com/volcengine/verl/pull/9269) |
 | 2026-10-15 | [Rollout routing replay](https://pth2002.github.io/rl-method-tracker/#method-r3_rollout_routing_replay) | AReaL | [PR #1496](https://github.com/inclusionAI/AReaL/pull/1496) |
 | 2026-09-14 | [Masked / rejection importance sampling for rollout-training mismatch](https://pth2002.github.io/rl-method-tracker/#method-mis) | OpenRLHF | [PR #1339](https://github.com/OpenRLHF/OpenRLHF/pull/1339) |
 | 2026-09-14 | [FlashREINFORCE](https://pth2002.github.io/rl-method-tracker/#method-flash_reinforce) | OpenRLHF | [PR #1339](https://github.com/OpenRLHF/OpenRLHF/pull/1339) |
 | 2026-09-11 | [ECHO](https://pth2002.github.io/rl-method-tracker/#method-echo) | verl recipes | [PR #142](https://github.com/verl-project/verl-recipe/pull/142) |
-| 2026-08-04 | [Direct Reward Optimisation](https://pth2002.github.io/rl-method-tracker/#method-dro) | verl | [PR #7245](https://github.com/volcengine/verl/pull/7245) |
 
-Framework histories as of 2026-12-14. The [project page](https://pth2002.github.io/rl-method-tracker/#landings) lists the latest ten.
+Framework histories as of 2026-12-21. The [project page](https://pth2002.github.io/rl-method-tracker/#landings) lists the latest ten.
 <!-- landings:end -->
 
 ## What else is here

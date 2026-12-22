@@ -1423,6 +1423,24 @@
       ],
       "published": "2025-04-24",
       "primary_category": "cs.LG"
+    },
+    "2610.07043": {
+      "arxiv": "2610.07043",
+      "title": "TRIAGE: Direction-Aware Mismatch Stabilization of Native NVFP4 Reinforcement Learning",
+      "authors": [
+        "Zhen Li",
+        "Shuai Zhang",
+        "Yanggan Gu",
+        "Yiming Zhang",
+        "Yang Yu",
+        "Mingfa Feng",
+        "Congkai Xie",
+        "Shuang Yu",
+        "Junjie Lai",
+        "Hongxia Yang"
+      ],
+      "published": "2026-10-05",
+      "primary_category": "cs.LG"
     }
   },
   "methods": {
@@ -3370,6 +3388,24 @@
       "title": "TRL GRPO With Replay Buffer",
       "authors": [],
       "url": "https://github.com/huggingface/trl/blob/main/docs/source/experimental.md"
+    },
+    "triage": {
+      "status": "ok",
+      "date": "2026-10-05",
+      "arxiv": "2610.07043",
+      "title": "TRIAGE: Direction-Aware Mismatch Stabilization of Native NVFP4 Reinforcement Learning",
+      "authors": [
+        "Zhen Li",
+        "Shuai Zhang",
+        "Yanggan Gu",
+        "Yiming Zhang",
+        "Yang Yu",
+        "Mingfa Feng",
+        "Congkai Xie",
+        "Shuang Yu",
+        "Junjie Lai",
+        "Hongxia Yang"
+      ]
     }
   }
 }

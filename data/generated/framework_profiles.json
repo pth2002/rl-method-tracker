@@ -3,11 +3,11 @@
  "core_sizes": {
   "verl": {
    "core_authors": 42,
-   "all_authors": 793
+   "all_authors": 796
   },
   "trl": {
    "core_authors": 2,
-   "all_authors": 558
+   "all_authors": 561
   },
   "openrlhf": {
    "core_authors": 2,
@@ -15,7 +15,7 @@
   },
   "nemo-rl": {
    "core_authors": 12,
-   "all_authors": 201
+   "all_authors": 208
   },
   "roll": {
    "core_authors": 5,
@@ -27,28 +27,28 @@
   },
   "areal": {
    "core_authors": 5,
-   "all_authors": 144
+   "all_authors": 149
   },
   "verl_recipe": {
    "core_authors": 14,
-   "all_authors": 55
+   "all_authors": 57
   }
  },
  "frameworks": {
   "verl": {
-   "methods_ever": 30,
-   "methods_now": 30,
-   "first_anywhere": 21,
-   "median_lag": 25,
-   "n_lags": 29,
+   "methods_ever": 31,
+   "methods_now": 31,
+   "first_anywhere": 22,
+   "median_lag": 28.5,
+   "n_lags": 30,
    "who": {
     "unresolved": 6,
-    "paper_author": 17,
+    "paper_author": 18,
     "other_named": 6,
     "core_contributor": 1
    },
    "tiers_now": {
-    "core": 12,
+    "core": 13,
     "recipe": 10,
     "option": 8
    },
@@ -199,9 +199,9 @@
    "median_frameworks_now": 1.0
   },
   "paper_author": {
-   "methods": 19,
+   "methods": 20,
    "in_3plus_now": 4,
-   "median_frameworks_now": 1
+   "median_frameworks_now": 1.0
   },
   "other_named": {
    "methods": 13,
@@ -897,6 +897,12 @@
    "method": "flash_reinforce",
    "framework": "openrlhf",
    "who": "core_contributor",
+   "n_frameworks_now": 1
+  },
+  {
+   "method": "triage",
+   "framework": "verl",
+   "who": "paper_author",
    "n_frameworks_now": 1
   }
  ]
