@@ -280,7 +280,7 @@ that introduced it, and validation fails until someone maps it. Options a framew
 the parsed places are not caught by this rule, so the parse is also checked against each framework's
 algorithm documentation. Adding `--record` also refreshes the public record of proposals through the
 GitHub API, which takes a few hours, and lists new proposal threads in
-`data/generated/process/uncoded_threads.jsonl`.
+`data/generated/process/uncoded_threads.jsonl`, one row for each paper a thread cites.
 
 A weekly pull request stays open when a person has to map a new option in `unmapped.json` to a method
 in `config/token_map.yaml`, adding the method to `data/methods.yaml` when it is new, code a new
