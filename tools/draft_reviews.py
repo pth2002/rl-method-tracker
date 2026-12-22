@@ -622,7 +622,7 @@ def draft_threads(dry: bool, budget: Budget | None = None, journal: DraftJournal
             label = c.outcome + (f", reasons {', '.join(c.reasons)}" if c.reasons else "")
             if method != c.method:
                 c.note += f" Method name {method!r} is taken from an earlier code for this paper."
-        draft = {"kind": "thread", "item": f"[{u['framework']} #{u['number']}]({u['url']})",
+        draft = {"kind": "thread", "item": f"[{u['framework']} #{u['number']}]({u['url']}), cites {u['arxiv']}",
                  "draft": label,
                  "evidence": (f"\"{c.quote}\" " if c.quote else "") + c.note, "confidence": c.confidence}
 
@@ -630,10 +630,10 @@ def draft_threads(dry: bool, budget: Budget | None = None, journal: DraftJournal
             with target.open("a", encoding="utf-8", newline="\n") as f:
                 f.write(json.dumps(rec, ensure_ascii=False) + "\n")
         journal.apply(draft, write)
-        done.add((u["framework"], u["number"]))
+        done.add((u["framework"], u["number"], u["arxiv"]))
         drafts.append(draft)
     if not dry:
-        rest = [u for u in items if (u["framework"], u["number"]) not in done]
+        rest = [u for u in items if (u["framework"], u["number"], u["arxiv"]) not in done]
         path.write_text("".join(json.dumps(u) + "\n" for u in rest), encoding="utf-8", newline="\n")
     return drafts
 

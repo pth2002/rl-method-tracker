@@ -306,6 +306,50 @@ class FixtureTests(unittest.TestCase):
         self.assertEqual(drafts[0]["draft"], "reference only, not a proposal")
         self.assertEqual(draft.jl(self.gen / "process/uncoded_threads.jsonl"), [])
 
+    def cite_two_papers(self):
+        papers = ("2501.00002", "2501.00003")
+        self.write("data/generated/pool_adoption.jsonl", "".join(json.dumps(
+            {"arxiv": a, "strict_general": True, "adopted": False}) + "\n" for a in papers))
+        self.write("data/generated/github/mentions.jsonl", "".join(json.dumps(dict(
+            arxiv=a, framework="trl", number=1, tier="link", place="opening", kind="pr", date="2026-10-21",
+            url="https://github.com/a/b/pull/1")) + "\n" for a in papers))
+
+    def waiting(self):
+        return [u["arxiv"] for u in draft.jl(self.gen / "process/uncoded_threads.jsonl")]
+
+    def test_thread_citing_two_papers_waits_for_a_code_of_each(self):
+        self.cite_two_papers()
+        update.list_uncoded()
+        self.assertEqual(self.waiting(), ["2501.00002", "2501.00003"])
+        for name in ("attempts_coded", "threads_reference_only"):
+            with self.subTest(coded_in=name):
+                self.write(f"data/generated/process/{name}.jsonl", json.dumps(dict(
+                    framework="trl", number=1, arxiv="2501.00003")) + "\n")
+                update.list_uncoded()
+                self.assertEqual(self.waiting(), ["2501.00002"])
+                self.write(f"data/generated/process/{name}.jsonl", "")
+
+    def test_draft_for_one_paper_keeps_the_other_paper_of_the_thread_pending(self):
+        self.cite_two_papers()
+        update.list_uncoded()
+        with patch.object(draft, "ask", side_effect=[thread_code(), None]):
+            with patch.object(draft.Threads, "prompt", return_value=("complete thread", "pull")):
+                drafts = draft.draft_threads(False, journal=self.journal)
+        self.assertEqual([d["item"] for d in drafts], ["[trl #1](https://github.com/a/b/pull/1), cites 2501.00002"])
+        self.assertEqual(self.waiting(), ["2501.00003"])
+        update.list_uncoded()
+        self.assertEqual(self.waiting(), ["2501.00003"])
+
+    def test_blocked_note_stays_with_its_own_paper(self):
+        self.cite_two_papers()
+        update.list_uncoded()
+        rows = draft.jl(self.gen / "process/uncoded_threads.jsonl")
+        rows[1]["draft_blocked"] = "unread pages"
+        self.write("data/generated/process/uncoded_threads.jsonl", "".join(json.dumps(r) + "\n" for r in rows))
+        update.list_uncoded()
+        self.assertEqual([r.get("draft_blocked") for r in draft.jl(self.gen / "process/uncoded_threads.jsonl")],
+                         [None, "unread pages"])
+
     def test_incomplete_thread_stays_pending_and_makes_no_model_call(self):
         self.populate(threads=1)
         with patch.object(draft.Threads, "prompt", side_effect=draft.IncompleteThread("unread pages")):
