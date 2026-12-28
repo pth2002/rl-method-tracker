@@ -1,8 +1,8 @@
 {
  "n_strict": 1598,
  "funnel": {
-  "cited_only": 20,
-  "implementation_pr": 29,
+  "cited_only": 21,
+  "implementation_pr": 28,
   "included": 37,
   "no_record": 1497,
   "request_only": 15
@@ -19,15 +19,15 @@
   "no_record_extrapolated": 1472
  },
  "n_threads": 31328,
- "attempt_threads": 54,
- "attempt_papers": 44,
- "attempt_prs": 33,
+ "attempt_threads": 53,
+ "attempt_papers": 43,
+ "attempt_prs": 32,
  "attempt_requests": 21,
  "pr_outcomes": {
   "closed_inactive": 2,
   "closed_no_comment": 1,
   "declined": 4,
-  "open_engaged": 5,
+  "open_engaged": 4,
   "open_no_reply": 17,
   "redirected": 2,
   "withdrawn": 2
@@ -51,17 +51,17 @@
   "surface": 11
  },
  "reasons_all": {
-  "completeness": 4,
+  "completeness": 3,
   "covered": 4,
   "demand": 8,
-  "design": 3,
+  "design": 2,
   "evidence": 3,
   "placement": 6,
-  "surface": 12
+  "surface": 11
  },
  "no_merger_reply": 22,
  "no_merger_reply_any_human": 4,
- "attempts_any_human_reply": 33,
+ "attempts_any_human_reply": 32,
  "landings_exact": 102,
  "landing_events_with_pr": 95,
  "landing_prior_request": 22,
@@ -88,11 +88,11 @@
    "median": 80
   }
  },
- "attempt_prs_with_detail": 33,
- "attempt_core_n": 32,
- "attempt_median_core_lines": 165.5,
- "open_attempt_prs": 22,
- "open_attempt_median_age": 164.5,
+ "attempt_prs_with_detail": 32,
+ "attempt_core_n": 31,
+ "attempt_median_core_lines": 162,
+ "open_attempt_prs": 21,
+ "open_attempt_median_age": 187,
  "open_attempt_over_180": 11,
  "by_framework": {
   "verl": {
@@ -172,8 +172,8 @@
    "author_prior_merger": 3,
    "self_merged": 1,
    "median_days_open": 6,
-   "attempts": 2,
-   "attempts_open": 1,
+   "attempts": 1,
+   "attempts_open": 0,
    "attempts_declined": 0,
    "attempts_redirected": 0,
    "attempts_stale": 1,
