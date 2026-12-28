@@ -2,12 +2,12 @@
  "core_definition": "smallest set of commit authors covering half of the main-branch commits made before the landing",
  "core_sizes": {
   "verl": {
-   "core_authors": 42,
-   "all_authors": 796
+   "core_authors": 43,
+   "all_authors": 807
   },
   "trl": {
    "core_authors": 2,
-   "all_authors": 561
+   "all_authors": 564
   },
   "openrlhf": {
    "core_authors": 2,
@@ -27,7 +27,7 @@
   },
   "areal": {
    "core_authors": 5,
-   "all_authors": 149
+   "all_authors": 151
   },
   "verl_recipe": {
    "core_authors": 14,
