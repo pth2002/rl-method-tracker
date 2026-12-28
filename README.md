@@ -97,7 +97,7 @@ rewrites this list.
 | 2026-09-14 | [FlashREINFORCE](https://pth2002.github.io/rl-method-tracker/#method-flash_reinforce) | OpenRLHF | [PR #1339](https://github.com/OpenRLHF/OpenRLHF/pull/1339) |
 | 2026-09-11 | [ECHO](https://pth2002.github.io/rl-method-tracker/#method-echo) | verl recipes | [PR #142](https://github.com/verl-project/verl-recipe/pull/142) |
 
-Framework histories as of 2026-12-21. The [project page](https://pth2002.github.io/rl-method-tracker/#landings) lists the latest ten.
+Framework histories as of 2026-12-28. The [project page](https://pth2002.github.io/rl-method-tracker/#landings) lists the latest ten.
 <!-- landings:end -->
 
 ## What else is here
